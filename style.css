@@ -47,3 +47,6 @@ details.clause p { margin: 6px 0 0; color: var(--muted); }
 table.grid { min-width: 520px; font-size: 14px; }
 table.grid th { text-align: left; padding: 8px 6px; border-bottom: 2px solid var(--line); color: var(--muted); font-weight: 600; }
 table.grid td, table.grid td:last-child { text-align: left; font-weight: normal; white-space: normal; vertical-align: top; padding: 8px 6px; }
+table.grid.pair { min-width: 0; }
+table.grid.pair td:first-child { width: 36%; font-weight: 600; }
+h3 { font-size: 15px; margin: 16px 0 4px; }

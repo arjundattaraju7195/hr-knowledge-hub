@@ -14,7 +14,8 @@
         "books",
         "mobile",
         "internet",
-        "professional-development"
+        "professional-development",
+        "meals"
       ]
     }
   ],
@@ -25,7 +26,7 @@
       "shortName": "HRA",
       "short": "Tax-free part of your salary when you pay rent.",
       "lastVerified": "2026-11-17",
-      "lastChanged": "2026-11-17",
+      "lastChanged": "2026-12-03",
       "whatIsIt": "HRA is a part of your salary that your employer pays you to help with rent. A portion of it can be tax-free (exempt) if you actually pay rent for a house you live in. The exempt portion is not added to your taxable income, so you pay less tax.",
       "benefit": "Instead of paying tax on the whole HRA, you pay tax only on the part that is not exempt. For someone in the 30% slab, every ₹1,00,000 of HRA that becomes exempt saves roughly ₹31,200 in tax (including 4% cess).",
       "whoCanClaim": [
@@ -139,6 +140,11 @@
       ],
       "changelog": [
         {
+          "date": "2026-12-03",
+          "type": "edit",
+          "note": "Added how it is administered."
+        },
+        {
           "date": "2026-11-17",
           "type": "created",
           "note": "Page created. Covers the 1 April 2026 change extending the 50% limit to 8 cities."
@@ -150,6 +156,53 @@
           "\"house rent allowance\" income tax"
         ],
         "mustMention": "\bHRA\b|house rent allowance"
+      },
+      "admin": {
+        "cycleHeading": "Monthly cycle",
+        "cycle": [
+          [
+            "Declare",
+            "Declare expected rent and your tax regime at joining or the start of the year."
+          ],
+          [
+            "Pay",
+            "HRA is paid monthly with salary."
+          ],
+          [
+            "TDS",
+            "Payroll estimates the exemption and spreads it across the year's TDS."
+          ],
+          [
+            "Prove",
+            "Submit rent receipts, agreement and landlord PAN (if needed) by the proof deadline."
+          ],
+          [
+            "True-up",
+            "Payroll recalculates. Missing proof means higher TDS in the last months."
+          ]
+        ],
+        "situations": [
+          [
+            "Joining or leaving mid-year",
+            "Calculated only for months employed. Share previous employer details."
+          ],
+          [
+            "Rent or city changes",
+            "Update the declaration. The calculation changes month by month."
+          ],
+          [
+            "Missed proof deadline",
+            "TDS is recovered; you can still claim in your return."
+          ],
+          [
+            "Shared rent",
+            "Each tenant usually claims only the share they actually pay."
+          ],
+          [
+            "Frequency of receipts",
+            "Some employers want monthly, others quarterly."
+          ]
+        ]
       }
     },
     "cea": {
@@ -158,7 +211,7 @@
       "shortName": "CEA",
       "short": "Tax-free part of your salary for your children's schooling.",
       "lastVerified": "2026-11-17",
-      "lastChanged": "2026-11-17",
+      "lastChanged": "2026-12-03",
       "whatIsIt": "CEA is a salary component your employer pays you towards your children's schooling. A fixed part of it is tax-free (exempt). Anything above the limit is taxed like normal salary.",
       "benefit": "The exempt part is not added to your taxable income, so you pay less tax. The old limits were tiny, so most people ignored this allowance. The new limits make it worth having in your salary structure. For someone in the 30% slab, every ₹1,00,000 of CEA that becomes exempt saves roughly ₹31,200 in tax (including 4% cess).",
       "whoCanClaim": [
@@ -258,6 +311,11 @@
       ],
       "changelog": [
         {
+          "date": "2026-12-03",
+          "type": "edit",
+          "note": "Added how it is administered."
+        },
+        {
           "date": "2026-11-17",
           "type": "created",
           "note": "Page created. Covers the 1 April 2026 rise in the tax-free limit to ₹3,000 per child per month."
@@ -269,6 +327,53 @@
           "\"hostel allowance\" tax exemption"
         ],
         "mustMention": "education allowance|hostel allowance|\bCEA\b"
+      },
+      "admin": {
+        "cycleHeading": "Monthly cycle",
+        "cycle": [
+          [
+            "Opt in",
+            "Choose the component and declare your children and tax regime."
+          ],
+          [
+            "Structure",
+            "A fixed amount is carved into your salary."
+          ],
+          [
+            "Pay",
+            "Paid monthly with salary."
+          ],
+          [
+            "TDS",
+            "Payroll leaves out the exempt part, up to the limit per child."
+          ],
+          [
+            "Verify",
+            "Some employers ask for school or hostel proof once a year."
+          ]
+        ],
+        "situations": [
+          [
+            "Child born or joins school mid-year",
+            "Usually applies from the month you declare it."
+          ],
+          [
+            "Child moves into or out of a hostel",
+            "Update the declaration so hostel allowance starts or stops."
+          ],
+          [
+            "Both parents claim",
+            "Confirm with payroll how the same children are treated."
+          ],
+          [
+            "Joining or leaving mid-year",
+            "Usually pro-rated by month."
+          ],
+          [
+            "Amount above the limit",
+            "The excess stays taxable."
+          ]
+        ]
       }
     },
     "lta": {
@@ -277,7 +382,7 @@
       "shortName": "LTA",
       "short": "Tax-free part of your salary for holiday travel within India.",
       "lastVerified": "2026-11-18",
-      "lastChanged": "2026-11-18",
+      "lastChanged": "2026-12-03",
       "whatIsIt": "LTA is a salary component your employer pays you to cover the fare of a holiday trip within India. If you actually travel and show proof, the part of LTA you spend on that fare is tax-free.",
       "benefit": "You do not pay tax on the LTA you use for qualifying travel, so your taxable salary drops. There is no fixed rupee cap. The limit is how much LTA your employer pays you and what the trip actually cost. For someone in the 30% slab, every ₹1,00,000 of LTA that becomes exempt saves roughly ₹31,200 in tax (including 4% cess).",
       "whoCanClaim": [
@@ -381,6 +486,11 @@
       ],
       "changelog": [
         {
+          "date": "2026-12-03",
+          "type": "edit",
+          "note": "Added how it is administered."
+        },
+        {
           "date": "2026-11-18",
           "type": "created",
           "note": "Page created. Covers the new 2026 to 2029 block and the proposed draft-rule changes."
@@ -392,6 +502,53 @@
           "\"leave travel concession\" income tax rules"
         ],
         "mustMention": "leave travel|\bLTA\b|\bLTC\b"
+      },
+      "admin": {
+        "cycleHeading": "Claim cycle",
+        "cycle": [
+          [
+            "Accrue",
+            "LTA is set in your CTC and accrues monthly or is paid yearly."
+          ],
+          [
+            "Travel",
+            "Take approved leave and keep tickets and boarding passes."
+          ],
+          [
+            "Claim",
+            "Submit the claim in the company's claim window."
+          ],
+          [
+            "Verify",
+            "Payroll checks fare, family members and the journey count."
+          ],
+          [
+            "Pay and TDS",
+            "The eligible fare is paid tax-free; the rest is taxed."
+          ]
+        ],
+        "situations": [
+          [
+            "No travel this year",
+            "It may carry forward or be paid out as taxable salary."
+          ],
+          [
+            "Is leave compulsory",
+            "Many companies require approved leave for the trip."
+          ],
+          [
+            "Joining mid-year",
+            "Declare journeys already claimed with earlier employers."
+          ],
+          [
+            "Leaving",
+            "Unclaimed LTA is usually paid as taxable or lapses."
+          ],
+          [
+            "Claim deadline",
+            "Late claims are often rejected until the next window."
+          ]
+        ]
       }
     },
     "car-fuel-driver": {
@@ -400,7 +557,7 @@
       "shortName": "Car fuel & driver",
       "short": "How much of your employer-paid car costs and driver is taxed.",
       "lastVerified": "2026-11-18",
-      "lastChanged": "2026-11-18",
+      "lastChanged": "2026-12-03",
       "whatIsIt": "Employers often pay for the fuel, upkeep and driver of a car you use. This is not a flat allowance. The tax law decides how much of that benefit is added to your taxable salary (called a perquisite). If the car is used only for official work and records are kept, nothing is added. If it is also used for personal trips, a fixed monthly amount is added.",
       "benefit": "For a car used only for work, the employer pays the costs and none of it is taxed to you. For a car used partly for personal trips, you are taxed on a fixed monthly amount set by the rules, not on what your employer actually spends. In 2026 those fixed amounts went up, so this benefit now costs more tax than before.",
       "whoCanClaim": [
@@ -541,6 +698,11 @@
       ],
       "changelog": [
         {
+          "date": "2026-12-03",
+          "type": "edit",
+          "note": "Added how it is administered."
+        },
+        {
           "date": "2026-11-18",
           "type": "created",
           "note": "Page created. Covers the 1 April 2026 rise in the taxable value of car and driver benefits."
@@ -553,7 +715,54 @@
         ],
         "mustMention": "company car|car perquisite|motor car|chauffeur|fuel reimbursement"
       },
-      "calcHeading": "How the taxable amount is worked out"
+      "calcHeading": "How the taxable amount is worked out",
+      "admin": {
+        "cycleHeading": "Monthly cycle",
+        "cycle": [
+          [
+            "Enrol",
+            "Choose the car benefit as per your grade; state ownership and engine size."
+          ],
+          [
+            "Record",
+            "Keep a trip logbook, fuel bills and driver payments."
+          ],
+          [
+            "Claim",
+            "Submit bills monthly, within the approved cap."
+          ],
+          [
+            "Value",
+            "Payroll adds the fixed taxable amount for personal use."
+          ],
+          [
+            "Certify",
+            "Employer certifies official use where claimed."
+          ]
+        ],
+        "situations": [
+          [
+            "Unused cap",
+            "May carry forward, lapse or be paid as taxable."
+          ],
+          [
+            "No driver for a month",
+            "Driver reimbursement usually stops for that month."
+          ],
+          [
+            "Car changed or sold",
+            "Inform payroll; the value and cap can change."
+          ],
+          [
+            "Long leave",
+            "Some companies reduce or stop the reimbursement."
+          ],
+          [
+            "Leaving",
+            "Check lease buy-out, transfer and recovery terms."
+          ]
+        ]
+      }
     },
     "nps": {
       "id": "nps",
@@ -561,7 +770,7 @@
       "shortName": "NPS",
       "short": "Tax deductions for retirement savings, including your employer's contribution.",
       "lastVerified": "2026-11-18",
-      "lastChanged": "2026-11-18",
+      "lastChanged": "2026-12-03",
       "calcHeading": "How the deduction is worked out",
       "whatIsIt": "NPS is a government-regulated retirement savings scheme. Money goes in during your working years and is invested. At retirement you take part of it as a lump sum and use the rest to buy a pension. On this page we only cover the tax side, which has three parts: your own contribution, an extra ₹50,000, and your employer's contribution.",
       "benefit": "What goes into NPS is cut from your taxable income, up to a limit, so you pay less tax. The employer contribution is the most useful part: it works in both tax regimes and sits outside the ₹1,50,000 Section 80C limit. For someone in the 30% slab, every ₹1,00,000 that becomes deductible saves roughly ₹31,200 in tax (including 4% cess).",
@@ -700,6 +909,11 @@
       ],
       "changelog": [
         {
+          "date": "2026-12-03",
+          "type": "edit",
+          "note": "Added how it is administered."
+        },
+        {
           "date": "2026-11-18",
           "type": "created",
           "note": "Page created. Covers the three NPS tax benefits and the move to a new section number."
@@ -711,6 +925,53 @@
           "\"80CCD\" NPS tax 2026"
         ],
         "mustMention": "\bNPS\b|80CCD|National Pension"
+      },
+      "admin": {
+        "cycleHeading": "Monthly cycle",
+        "cycle": [
+          [
+            "Opt in",
+            "Share your PRAN and choose the employer contribution percentage."
+          ],
+          [
+            "Structure",
+            "The contribution is carved out of CTC, based on Basic + DA."
+          ],
+          [
+            "Deduct",
+            "Payroll processes it each month."
+          ],
+          [
+            "Deposit",
+            "Employer remits it to your NPS account."
+          ],
+          [
+            "Check",
+            "Match your NPS statement with your payslips."
+          ]
+        ],
+        "situations": [
+          [
+            "Changing the percentage",
+            "Often allowed only once a year or in set windows."
+          ],
+          [
+            "Salary revision",
+            "The contribution usually moves with Basic."
+          ],
+          [
+            "Delayed credit",
+            "Raise it with payroll if a month is missing."
+          ],
+          [
+            "Leaving",
+            "The account stays with you; shift it to the next employer."
+          ],
+          [
+            "High earners",
+            "Check the combined ₹7,50,000 cap with EPF and superannuation."
+          ]
+        ]
       }
     },
     "gifts": {
@@ -719,7 +980,7 @@
       "shortName": "Gift vouchers",
       "short": "Tax-free gifts and vouchers from your employer, up to a yearly limit.",
       "lastVerified": "2026-11-18",
-      "lastChanged": "2026-11-18",
+      "lastChanged": "2026-12-03",
       "calcHeading": "How the tax is worked out",
       "whatIsIt": "Your employer can give you gifts, vouchers or tokens during the year, such as a Diwali hamper or a shopping voucher. If their total value stays within a limit, there is no tax on them. If it goes over, the whole amount becomes taxable.",
       "benefit": "A gift gives you value without it being added to your salary. A ₹10,000 voucher costs the employer ₹10,000 and you pay no tax on it. The same ₹10,000 paid as a bonus would be taxed at your slab rate, which is ₹3,120 at the 30% slab (including 4% cess).",
@@ -859,6 +1120,11 @@
       ],
       "changelog": [
         {
+          "date": "2026-12-03",
+          "type": "edit",
+          "note": "Added how it is administered."
+        },
+        {
           "date": "2026-11-18",
           "type": "created",
           "note": "Page created. Covers the 1 April 2026 rise in the tax-free gift limit to ₹15,000 a year."
@@ -870,6 +1136,53 @@
           "employee gift tax-free Income-tax Rules 2026"
         ],
         "mustMention": "gift"
+      },
+      "admin": {
+        "cycleHeading": "Yearly cycle",
+        "cycle": [
+          [
+            "Plan",
+            "HR sets occasions and amounts."
+          ],
+          [
+            "Issue",
+            "Vouchers or gifts are given on the occasion."
+          ],
+          [
+            "Record",
+            "Payroll logs each value against your yearly total."
+          ],
+          [
+            "Test",
+            "The total is compared with the yearly limit."
+          ],
+          [
+            "TDS",
+            "If the limit is crossed, the full amount is taxed."
+          ]
+        ],
+        "situations": [
+          [
+            "Several occasions",
+            "All are added together for the year."
+          ],
+          [
+            "Joining mid-year",
+            "Ask how gifts from an earlier employer are treated."
+          ],
+          [
+            "Cash or redeemable voucher",
+            "Taxed as salary."
+          ],
+          [
+            "Voucher expiry",
+            "Unused vouchers usually lapse."
+          ],
+          [
+            "Tax on excess",
+            "Check whether you or the company bears it."
+          ]
+        ]
       }
     },
     "books": {
@@ -878,7 +1191,7 @@
       "shortName": "Books & periodicals",
       "short": "Tax-free reimbursement for books and journals you buy for work.",
       "lastVerified": "2026-11-18",
-      "lastChanged": "2026-11-18",
+      "lastChanged": "2026-12-03",
       "calcHeading": "How the exempt amount is worked out",
       "whatIsIt": "Your employer pays you an amount to buy books, magazines, journals and newspapers that help you do your job. You claim it by showing the bills. The part you actually spend, up to what your employer provides, is tax-free.",
       "benefit": "The reimbursed amount is not added to your taxable salary, so you pay less tax. It is a modest saving, but it is a legitimate one if you really buy such material for work. For someone in the 30% slab, every ₹1,00,000 that becomes exempt saves roughly ₹31,200 in tax (including 4% cess).",
@@ -982,6 +1295,11 @@
       ],
       "changelog": [
         {
+          "date": "2026-12-03",
+          "type": "edit",
+          "note": "Added how it is administered."
+        },
+        {
           "date": "2026-11-18",
           "type": "created",
           "note": "Page created. No change found from 1 April 2026."
@@ -993,6 +1311,53 @@
           "\"periodicals allowance\" income tax rules 2026"
         ],
         "mustMention": "periodical|books and"
+      },
+      "admin": {
+        "cycleHeading": "Monthly cycle",
+        "cycle": [
+          [
+            "Opt in",
+            "Choose the component in your flexi benefit plan."
+          ],
+          [
+            "Structure",
+            "A monthly amount is carved out of CTC."
+          ],
+          [
+            "Buy",
+            "Pay for work-related books or subscriptions."
+          ],
+          [
+            "Claim",
+            "Upload bills monthly or quarterly."
+          ],
+          [
+            "Settle",
+            "Approved bills are tax-free; the rest is taxed."
+          ]
+        ],
+        "situations": [
+          [
+            "Unclaimed balance",
+            "Usually carries forward in the year, then paid as taxable."
+          ],
+          [
+            "What counts",
+            "Check treatment of e-books, online subscriptions and devices."
+          ],
+          [
+            "Annual subscriptions",
+            "Ask whether one large bill can be claimed against several months."
+          ],
+          [
+            "Joining or leaving",
+            "The limit is usually pro-rated."
+          ],
+          [
+            "Claim deadline",
+            "Late bills may be rejected."
+          ]
+        ]
       }
     },
     "mobile": {
@@ -1123,6 +1488,11 @@
       "changelog": [
         {
           "date": "2026-12-03",
+          "type": "edit",
+          "note": "Added how it is administered."
+        },
+        {
+          "date": "2026-12-03",
           "type": "created",
           "note": "Page created. No change found from 1 April 2026."
         }
@@ -1133,6 +1503,53 @@
           "\"telephone allowance\" income tax rules"
         ],
         "mustMention": "(mobile|telephone|phone)[ -](bill|reimbursement|allowance|expense)"
+      },
+      "admin": {
+        "cycleHeading": "Monthly cycle",
+        "cycle": [
+          [
+            "Eligibility",
+            "Cap is set by grade or role."
+          ],
+          [
+            "Pay",
+            "You pay the mobile bill."
+          ],
+          [
+            "Claim",
+            "Upload bill and payment proof by the cut-off."
+          ],
+          [
+            "Approve",
+            "Manager or payroll checks the amount against the cap."
+          ],
+          [
+            "Settle",
+            "Reimbursed with salary or separately, without TDS."
+          ]
+        ],
+        "situations": [
+          [
+            "Unused cap",
+            "May carry forward or lapse."
+          ],
+          [
+            "Prepaid recharges",
+            "Check which proof is accepted."
+          ],
+          [
+            "Family or bundled plan",
+            "Often only your own number's share is allowed."
+          ],
+          [
+            "Long leave",
+            "Some companies pause reimbursement."
+          ],
+          [
+            "Joining or leaving",
+            "Usually pro-rated; check the last claim date."
+          ]
+        ]
       }
     },
     "professional-development": {
@@ -1267,6 +1684,11 @@
       "changelog": [
         {
           "date": "2026-12-03",
+          "type": "edit",
+          "note": "Added how it is administered."
+        },
+        {
+          "date": "2026-12-03",
           "type": "created",
           "note": "Page created with a cautious tax view. No change found from 1 April 2026."
         }
@@ -1277,6 +1699,53 @@
           "\"research allowance\" OR \"professional pursuit allowance\" income tax"
         ],
         "mustMention": "(professional (development|pursuit)|research|training|learning) allowance"
+      },
+      "admin": {
+        "cycleHeading": "Claim cycle",
+        "cycle": [
+          [
+            "Budget",
+            "A yearly amount is set by grade or policy."
+          ],
+          [
+            "Approve",
+            "Get approval before enrolling."
+          ],
+          [
+            "Pay",
+            "You pay, or the company pays the provider."
+          ],
+          [
+            "Claim",
+            "Submit receipt and completion proof."
+          ],
+          [
+            "Settle",
+            "Payroll decides taxable or tax-free and applies TDS."
+          ]
+        ],
+        "situations": [
+          [
+            "Training bond",
+            "Check the recovery amount and period if you leave."
+          ],
+          [
+            "Course not completed or failed",
+            "Reimbursement may be refused or recovered."
+          ],
+          [
+            "Unused budget",
+            "Usually lapses at year end."
+          ],
+          [
+            "Course across two years",
+            "Check which year's budget applies."
+          ],
+          [
+            "Eligibility",
+            "Probation or notice period may block claims."
+          ]
+        ]
       }
     },
     "internet": {
@@ -1407,6 +1876,11 @@
       "changelog": [
         {
           "date": "2026-12-03",
+          "type": "edit",
+          "note": "Added how it is administered."
+        },
+        {
+          "date": "2026-12-03",
           "type": "created",
           "note": "Page created. No change found from 1 April 2026."
         }
@@ -1417,6 +1891,240 @@
           "\"internet allowance\" income tax rules"
         ],
         "mustMention": "(internet|broadband|wi-?fi) (bill|reimbursement|allowance|expense)"
+      },
+      "admin": {
+        "cycleHeading": "Monthly cycle",
+        "cycle": [
+          [
+            "Eligibility",
+            "Cap is set by role or work arrangement."
+          ],
+          [
+            "Pay",
+            "You pay the broadband or data bill."
+          ],
+          [
+            "Claim",
+            "Upload invoice and payment proof by the cut-off."
+          ],
+          [
+            "Approve",
+            "Payroll checks the amount against the cap."
+          ],
+          [
+            "Settle",
+            "Reimbursed with salary or separately, without TDS."
+          ]
+        ],
+        "situations": [
+          [
+            "Quarterly or annual plans",
+            "Often split across the months covered."
+          ],
+          [
+            "Bill in another name",
+            "Often rejected."
+          ],
+          [
+            "Bundled bill (TV, OTT)",
+            "Usually only the internet portion is allowed."
+          ],
+          [
+            "Work from office",
+            "Eligibility may be limited to remote or hybrid roles."
+          ],
+          [
+            "Installation and router",
+            "Check whether these are covered at all."
+          ]
+        ]
+      }
+    },
+    "meals": {
+      "id": "meals",
+      "title": "Meal Vouchers and Meal Cards",
+      "shortName": "Meal cards",
+      "short": "Tax-free food benefit through a meal card or voucher.",
+      "lastVerified": "2026-12-03",
+      "lastChanged": "2026-12-03",
+      "calcHeading": "How the tax-free amount is worked out",
+      "whatIsIt": "Your employer gives you a meal card or voucher usable only for food, or provides meals at work during working hours. Cards are usually loaded once a month.",
+      "benefit": "The eligible value is not added to your taxable salary. Compared with taking ₹8,800 a month as taxable pay, the saving is about ₹32,900 a year at the 30% slab (including 4% cess).",
+      "whoCanClaim": [
+        "Salaried employees whose employer offers a meal card, voucher or meals at work.",
+        "Old tax regime, and reported as available in the new regime from 1 April 2026."
+      ],
+      "howCalculated": {
+        "intro": "The limit is reported as per meal. A monthly load is how companies package it.",
+        "steps": [
+          "The limit is ₹200 per meal.",
+          "A common monthly load is ₹200 × 2 meals × 22 working days = ₹8,800.",
+          "Any value above ₹200 for a meal is taxable."
+        ]
+      },
+      "table": {
+        "heading": "How the payment method changes the tax",
+        "columns": [
+          "How it is given",
+          "Tax result"
+        ],
+        "rows": [
+          [
+            "Meal card or voucher, usable only for food",
+            "Tax-free up to ₹200 per meal"
+          ],
+          [
+            "Meals provided at work during working hours",
+            "Tax-free up to ₹200 per meal"
+          ],
+          [
+            "Cash meal or food allowance in salary",
+            "Fully taxable"
+          ]
+        ]
+      },
+      "admin": {
+        "cycleHeading": "Monthly cycle",
+        "cycle": [
+          [
+            "Opt in",
+            "Choose the meal card in your flexi benefit plan at joining or at the start of the year."
+          ],
+          [
+            "Structure",
+            "The amount is carved out of CTC, usually from special allowance."
+          ],
+          [
+            "Load",
+            "The card is credited, often ₹8,800 at the start of the month."
+          ],
+          [
+            "Spend",
+            "Use it at food merchants only. No cash withdrawal or transfer."
+          ],
+          [
+            "Payslip and TDS",
+            "The card amount is shown and left out of taxable salary."
+          ]
+        ],
+        "situations": [
+          [
+            "Joining mid-month",
+            "Load is usually pro-rated."
+          ],
+          [
+            "Leaving",
+            "Loads stop; advance credit for unworked days may be recovered."
+          ],
+          [
+            "Long or unpaid leave",
+            "Some companies reduce the next load."
+          ],
+          [
+            "Unused balance",
+            "Usually carries forward until the card or balance expires."
+          ],
+          [
+            "Changing or opting out",
+            "Often allowed only in set windows."
+          ],
+          [
+            "Lost card",
+            "Block and reissue through the provider."
+          ],
+          [
+            "Flat monthly amount",
+            "Ask payroll how it is justified against the per-meal limit."
+          ]
+        ]
+      },
+      "clauses": [
+        {
+          "title": "Non-cash only",
+          "text": "The card or voucher must not be transferable or exchangeable for cash."
+        },
+        {
+          "title": "Food outlets only",
+          "text": "It should be usable only at eating outlets."
+        },
+        {
+          "title": "Per meal limit",
+          "text": "The ₹200 limit is per meal. The ₹1,05,600 yearly figure is arithmetic for 2 meals on 22 days a month, not a separate annual limit."
+        },
+        {
+          "title": "Replaces pay",
+          "text": "The card is normally part of your CTC, so it replaces taxable pay rather than adding to it."
+        },
+        {
+          "title": "Where it sits in the law",
+          "text": "The old rule was Rule 3(7)(iii) of the 1962 Rules. Sources cite Rule 15 of the Income-tax Rules, 2026. This is not confirmed from the official text."
+        }
+      ],
+      "latestUpdate": {
+        "effectiveDate": "2026-04-01",
+        "headline": "Tax-free limit raised from ₹50 to ₹200 per meal.",
+        "status": "Confirm against notified rules.",
+        "details": [
+          "The per-meal limit is reported as ₹200 from 1 April 2026, up from ₹50.",
+          "The new regime is reported to allow it, as the old restriction was not carried into the new rule."
+        ]
+      },
+      "example": {
+        "scenario": "Your card is loaded with ₹8,800 a month and you use it for meals within the limit.",
+        "rows": [
+          {
+            "label": "Per meal limit",
+            "value": "₹200"
+          },
+          {
+            "label": "Monthly load (2 meals × 22 days)",
+            "value": "₹8,800"
+          },
+          {
+            "label": "Yearly amount",
+            "value": "₹1,05,600"
+          }
+        ],
+        "result": "Tax-free amount = ₹1,05,600 a year, if used within the conditions.",
+        "compare": "Approximate yearly saving: ₹32,900 at 30%, ₹22,000 at 20%, ₹11,000 at 10% (including 4% cess)."
+      },
+      "documents": [
+        "Your company's meal card policy",
+        "Card statements",
+        "Your flexi benefit declaration"
+      ],
+      "watchOut": [
+        "A food allowance paid in cash does not qualify.",
+        "Value above ₹200 for a meal is taxable.",
+        "Check card expiry and usage rules."
+      ],
+      "sources": [
+        {
+          "title": "Tax2win: meal voucher tax exemption 2026",
+          "url": "https://tax2win.in/guide/meal-voucher-itr-tax-saving-guide-india-2026"
+        },
+        {
+          "title": "CAalley: meal cards under the draft rules",
+          "url": "https://www.caalley.com/news-updates/indian-news/get-up-to-rs-1-05-lakh-income-tax-exemption-on-meal-cards-draft-tax-rules-2026-boost-salaried-savings"
+        },
+        {
+          "title": "Pazcare: structuring food allowance in the new tax regime",
+          "url": "https://www.pazcare.com/blog/how-hrs-should-structure-food-allowance-in-the-new-tax-regime"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-03",
+          "type": "created",
+          "note": "Page created. Per-meal limit reported as ₹200 from 1 April 2026."
+        }
+      ],
+      "watch": {
+        "queries": [
+          "\"meal voucher\" tax exemption",
+          "\"meal card\" income tax rules"
+        ],
+        "mustMention": "meal (voucher|card|coupon|allowance)|food (coupon|card|allowance)"
       }
     }
   }

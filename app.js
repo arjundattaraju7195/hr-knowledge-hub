@@ -66,6 +66,13 @@ function viewCategory(id) {
   );
 }
 
+// Two-column table used by the administration section; narrow enough to fit a phone without scrolling.
+function pairTable(columns, rows) {
+  return h("table", { class: "grid pair" },
+    h("thead", {}, h("tr", {}, columns.map(c => h("th", {}, c)))),
+    h("tbody", {}, rows.map(r => h("tr", {}, r.map(c => h("td", {}, c))))));
+}
+
 function viewTopic(id) {
   const t = DATA.topics[id];
   if (!t) return viewHome();
@@ -112,6 +119,14 @@ function viewTopic(id) {
         h("table", {}, ex.rows.map(r => h("tr", {}, h("td", {}, r.label), h("td", {}, r.value)))),
         h("div", { class: "result" }, ex.result),
         h("p", { class: "muted", style: "margin-top:10px" }, ex.compare))),
+
+    t.admin && h("div", {},
+      h("h2", {}, "How it is administered"),
+      h("p", { class: "muted" }, "Typical practice. It varies by employer, so check your company policy."),
+      h("h3", {}, t.admin.cycleHeading),
+      pairTable(["Step", "What happens"], t.admin.cycle.map(([a, b], i) => [(i + 1) + ". " + a, b])),
+      h("h3", {}, "Situations to check in your company policy"),
+      pairTable(["Situation", "Common handling"], t.admin.situations)),
 
     h("h2", {}, "Rules and clauses (tap to open)"),
     ...t.clauses.map(c => h("details", { class: "clause" }, h("summary", {}, c.title), h("p", {}, c.text))),
