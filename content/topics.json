@@ -13,6 +13,7 @@
         "gifts",
         "books",
         "mobile",
+        "internet",
         "professional-development"
       ]
     }
@@ -1061,7 +1062,7 @@
         },
         {
           "title": "Handsets and home broadband",
-          "text": "Buying a phone is a separate matter from bill reimbursement. The treatment of home broadband has not been checked for this page."
+          "text": "Buying a phone is a separate matter from bill reimbursement. Home broadband is covered on the Internet Reimbursement page."
         },
         {
           "title": "Where it sits in the law",
@@ -1131,7 +1132,7 @@
           "\"mobile reimbursement\" tax",
           "\"telephone allowance\" income tax rules"
         ],
-        "mustMention": "(mobile|telephone|phone)[ -](bill|reimbursement|allowance|expense)|internet allowance"
+        "mustMention": "(mobile|telephone|phone)[ -](bill|reimbursement|allowance|expense)"
       }
     },
     "professional-development": {
@@ -1276,6 +1277,146 @@
           "\"research allowance\" OR \"professional pursuit allowance\" income tax"
         ],
         "mustMention": "(professional (development|pursuit)|research|training|learning) allowance"
+      }
+    },
+    "internet": {
+      "id": "internet",
+      "title": "Internet Reimbursement",
+      "shortName": "Internet reimbursement",
+      "short": "Tax-free reimbursement of your actual broadband or data bills.",
+      "lastVerified": "2026-12-03",
+      "lastChanged": "2026-12-03",
+      "calcHeading": "How the tax-free amount is worked out",
+      "whatIsIt": "Your employer pays you back for your home broadband, Wi-Fi or data bills, or pays them directly. When it is paid against actual bills, it is reported to be tax-free.",
+      "benefit": "The reimbursed amount is not added to your taxable salary, so you pay less tax. For someone in the 30% slab, every ₹10,000 reimbursed against bills instead of paid as salary saves roughly ₹3,120 in tax (including 4% cess).",
+      "whoCanClaim": [
+        "Salaried employees whose employer offers an internet or broadband reimbursement.",
+        "Both the old and new tax regimes, according to the sources found.",
+        "The official-use part is what qualifies. The personal-use portion may be taxable."
+      ],
+      "howCalculated": {
+        "intro": "Only what is actually billed and reimbursed can be tax-free.",
+        "steps": [
+          "Take your actual broadband or data bills.",
+          "Take the cap in your company policy.",
+          "The reimbursement is the lower of the two. Anything paid to you beyond your bills is taxable."
+        ]
+      },
+      "table": {
+        "heading": "How the payment method changes the tax",
+        "columns": [
+          "How it is paid",
+          "Tax result"
+        ],
+        "rows": [
+          [
+            "Reimbursed against your actual bills",
+            "Not taxed"
+          ],
+          [
+            "Employer pays the bill directly",
+            "Not taxed"
+          ],
+          [
+            "Fixed monthly internet allowance, no bills",
+            "Fully taxable"
+          ]
+        ]
+      },
+      "clauses": [
+        {
+          "title": "Reimbursement against bills",
+          "text": "The tax-free treatment depends on actual bills. Without them, the amount is taxable."
+        },
+        {
+          "title": "A fixed allowance does not qualify",
+          "text": "An internet allowance credited with your salary, whatever you spend, is taxed as salary."
+        },
+        {
+          "title": "Official use",
+          "text": "The part used for work is what qualifies. Personal use may be treated as taxable."
+        },
+        {
+          "title": "Your own connection",
+          "text": "Sources say the bill should be in your own name. A shared family connection, or one in a relative's name, is risky."
+        },
+        {
+          "title": "No confirmed rupee limit",
+          "text": "No fixed limit was found for private-sector employees. Your company policy sets the cap."
+        },
+        {
+          "title": "Equipment is separate",
+          "text": "Buying a router or other equipment is a different matter from bill reimbursement."
+        },
+        {
+          "title": "Where it sits in the law",
+          "text": "Sources place internet with telephone expenses under the old Rule 3(7)(ix), whose wording speaks of telephones including mobile phones. Several sources say perquisite valuation moved to Rule 15 of the Income-tax Rules, 2026. Neither point is confirmed from the official text."
+        }
+      ],
+      "latestUpdate": {
+        "effectiveDate": "2026-04-01",
+        "headline": "No change found from 1 April 2026.",
+        "status": "Confirm against notified rules.",
+        "details": [
+          "The Income-tax Act, 2025 and the Income-tax Rules, 2026 now govern this. No change to how internet reimbursement is treated was found.",
+          "Reimbursement against actual bills is reported to be tax-free in both regimes.",
+          "A fixed allowance paid without bills remains taxable."
+        ]
+      },
+      "example": {
+        "scenario": "Your broadband bill is ₹1,200 a month and your company reimburses up to ₹1,000.",
+        "rows": [
+          {
+            "label": "A. Actual bills for the year",
+            "value": "₹14,400"
+          },
+          {
+            "label": "B. Company cap for the year",
+            "value": "₹12,000"
+          }
+        ],
+        "result": "Tax-free amount = lower of A and B = ₹12,000. The other ₹2,400 is your own cost.",
+        "compare": "At the 30% slab this saves about ₹3,700 a year compared with receiving it as taxable salary."
+      },
+      "documents": [
+        "Monthly internet invoices",
+        "Proof of payment",
+        "Reimbursement claim form submitted to your employer",
+        "Your company's reimbursement policy"
+      ],
+      "watchOut": [
+        "Without bills the amount is taxable.",
+        "Preferably keep the connection in your own name.",
+        "The personal-use portion may be taxable.",
+        "Anything paid to you beyond your bills is taxable."
+      ],
+      "sources": [
+        {
+          "title": "Keka: internet allowance, exemption and claim rules",
+          "url": "https://www.keka.com/internet-allowance"
+        },
+        {
+          "title": "Pluxee: employee internet allowance in India 2026",
+          "url": "https://www.pluxee.in/blog/employee-internet-allowance-in-india-exemptions-best-practices/"
+        },
+        {
+          "title": "ClearTax: telephone and internet allowance tax exemption",
+          "url": "https://cleartax.in/s/telephone-and-internet-allowance-tax-exemption"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-03",
+          "type": "created",
+          "note": "Page created. No change found from 1 April 2026."
+        }
+      ],
+      "watch": {
+        "queries": [
+          "\"internet reimbursement\" tax",
+          "\"internet allowance\" income tax rules"
+        ],
+        "mustMention": "(internet|broadband|wi-?fi) (bill|reimbursement|allowance|expense)"
       }
     }
   }
