@@ -12,7 +12,8 @@
         "nps",
         "gifts",
         "books",
-        "mobile"
+        "mobile",
+        "professional-development"
       ]
     }
   ],
@@ -1131,6 +1132,150 @@
           "\"telephone allowance\" income tax rules"
         ],
         "mustMention": "(mobile|telephone|phone)[ -](bill|reimbursement|allowance|expense)|internet allowance"
+      }
+    },
+    "professional-development": {
+      "id": "professional-development",
+      "title": "Professional Development Allowance",
+      "shortName": "Professional development allowance",
+      "short": "Money for courses and certifications. Tax result depends on how it is paid.",
+      "lastVerified": "2026-12-03",
+      "lastChanged": "2026-12-03",
+      "calcHeading": "How the tax-free amount is worked out",
+      "whatIsIt": "Your employer gives you money for learning, such as courses, certifications, conferences or memberships. \"Professional development allowance\" is a company label, not a named exemption in the tax law.",
+      "benefit": "A saving is possible only for money actually spent on job-related learning. A fixed allowance paid without bills is taxed like salary. In the old regime, if ₹10,000 qualifies and you are in the 30% slab, the saving is roughly ₹3,120 (including 4% cess).",
+      "whoCanClaim": [
+        "Salaried employees whose employer offers a learning reimbursement or pays course fees.",
+        "Reimbursement against bills: treat as possible in the old regime only.",
+        "New regime: treat the allowance as taxable."
+      ],
+      "howCalculated": {
+        "intro": "For a reimbursement claimed in the old regime, the most that can be tax-free is what you actually spent.",
+        "steps": [
+          "Take what your employer provides for professional development.",
+          "Take what you actually spent on job-related learning, shown by bills.",
+          "At best, the lower of the two is tax-free. Anything else is taxable."
+        ]
+      },
+      "table": {
+        "heading": "How the payment method changes the tax",
+        "columns": [
+          "How it is paid",
+          "Cautious view"
+        ],
+        "rows": [
+          [
+            "Fixed monthly allowance, no bills",
+            "Taxable"
+          ],
+          [
+            "Reimbursed against bills for job-related courses",
+            "Possibly tax-free up to actual spend, old regime only"
+          ],
+          [
+            "Employer pays the course provider directly for job training",
+            "Generally not taxed"
+          ],
+          [
+            "Any allowance in the new regime",
+            "Treat as taxable"
+          ]
+        ]
+      },
+      "clauses": [
+        {
+          "title": "Not a named exemption",
+          "text": "The nearest legal category is the allowance for academic research and other professional pursuits. Whether an ordinary corporate learning budget falls inside it is not settled."
+        },
+        {
+          "title": "Actual spending only",
+          "text": "Where the exemption applies, it is limited to the expense actually incurred. Any unused amount is taxable."
+        },
+        {
+          "title": "The label does not decide",
+          "text": "Calling a payment a research or development allowance does not by itself make it tax-free."
+        },
+        {
+          "title": "Scope is disputed",
+          "text": "One view is that the exemption covers only pursuits in educational or research institutions."
+        },
+        {
+          "title": "Old regime is also uncertain",
+          "text": "One commentary lists the exemption as available in the old regime but also questions whether the 2026 rules preserve it."
+        },
+        {
+          "title": "Employer-paid training",
+          "text": "Training paid by the employer for your job is generally reported as not taxed. This rests on older secondary sources."
+        },
+        {
+          "title": "Where it sits in the law",
+          "text": "The old law was Section 10(14) with Rule 2BB. Secondary sources map it to Section 11 with Schedule III (entry 12) of the Income-tax Act, 2025 and Rule 280 of the Income-tax Rules, 2026. This is not confirmed from the official text."
+        }
+      ],
+      "latestUpdate": {
+        "effectiveDate": "2026-04-01",
+        "headline": "No change found from 1 April 2026.",
+        "status": "Confirm against notified rules.",
+        "details": [
+          "The Income-tax Act, 2025 and the Income-tax Rules, 2026 now govern this. One comparison table marks this allowance as unchanged: exempt up to actual expense.",
+          "Other commentary says the exemption is not available in the new regime.",
+          "A fixed allowance paid without bills should be treated as taxable."
+        ]
+      },
+      "example": {
+        "scenario": "Your employer gives ₹60,000 a year for professional development. You spend ₹40,000 on certification and conference fees and have the bills. You are in the old regime.",
+        "rows": [
+          {
+            "label": "A. Amount from employer",
+            "value": "₹60,000"
+          },
+          {
+            "label": "B. Actual spend with bills",
+            "value": "₹40,000"
+          }
+        ],
+        "result": "Best case: ₹40,000 is tax-free and ₹20,000 is taxable.",
+        "compare": "At the 30% slab the best case saves about ₹12,500. In the new regime, treat the full ₹60,000 as taxable."
+      },
+      "documents": [
+        "Course, exam and conference receipts",
+        "Certificates or proof of attendance",
+        "Your employer's approval or policy letter",
+        "Proof that the learning relates to your job"
+      ],
+      "watchOut": [
+        "This is a weaker tax benefit than most others in this app. Check with your payroll team before planning around it.",
+        "A fixed allowance without bills is taxable.",
+        "General interest courses are unlikely to qualify.",
+        "If your employer can recover training costs under a bond, check how that affects you."
+      ],
+      "sources": [
+        {
+          "title": "TaxGuru: comparative overview of salary allowances, old vs new Act",
+          "url": "https://taxguru.in/income-tax/comparative-overview-salary-allowances-old-new-income-tax-act.html"
+        },
+        {
+          "title": "TaxBizMantra: salary allowances exempt under the new tax regime",
+          "url": "https://taxbizmantra.com/salary-allowances-exempt-under-the-new-tax-regime/"
+        },
+        {
+          "title": "ClearTax: professional pursuit allowance",
+          "url": "https://cleartax.in/s/professional-pursuit-allowance"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-03",
+          "type": "created",
+          "note": "Page created with a cautious tax view. No change found from 1 April 2026."
+        }
+      ],
+      "watch": {
+        "queries": [
+          "\"professional development allowance\" tax",
+          "\"research allowance\" OR \"professional pursuit allowance\" income tax"
+        ],
+        "mustMention": "(professional (development|pursuit)|research|training|learning) allowance"
       }
     }
   }
