@@ -9,6 +9,7 @@
         "cea",
         "lta",
         "car-fuel-driver",
+        "car-lease",
         "nps",
         "gifts",
         "books",
@@ -2125,6 +2126,206 @@
           "\"meal card\" income tax rules"
         ],
         "mustMention": "meal (voucher|card|coupon|allowance)|food (coupon|card|allowance)"
+      }
+    },
+    "car-lease": {
+      "id": "car-lease",
+      "title": "Car Lease",
+      "shortName": "Car lease",
+      "short": "A company-leased car paid from your CTC, taxed at a fixed monthly value.",
+      "lastVerified": "2026-12-03",
+      "lastChanged": "2026-12-03",
+      "calcHeading": "How the tax saving is worked out",
+      "whatIsIt": "Your company leases a car for your use and pays the rental from your CTC. Fuel, maintenance and a driver can be included, depending on policy.",
+      "benefit": "The lease and running costs come out of your CTC before tax. In their place, only a fixed monthly taxable value (the perquisite) is added to your income, so taxable salary usually goes down. You are still paying for the car out of your CTC.",
+      "whoCanClaim": [
+        "Salaried employees whose employer offers a car lease, usually from a certain grade.",
+        "Reported as working in both the old and new tax regimes, as the car is valued the same way in both."
+      ],
+      "howCalculated": {
+        "intro": "Compare what leaves your taxable salary with what is added back.",
+        "steps": [
+          "Add up the monthly lease rental, fuel, maintenance and driver cost taken from your CTC.",
+          "Find the fixed taxable value for your car and driver in the table below.",
+          "The difference is the reduction in your taxable salary. Multiply it by your tax rate to estimate the saving."
+        ]
+      },
+      "table": {
+        "heading": "Taxable value added per month (employer-leased car, partly personal use)",
+        "columns": [
+          "Case",
+          "Car up to 1.6 litres (or electric)",
+          "Car above 1.6 litres",
+          "Driver, added on top"
+        ],
+        "rows": [
+          [
+            "Employer pays running costs",
+            "₹5,000",
+            "₹7,000",
+            "₹3,000"
+          ],
+          [
+            "You pay the running costs of personal use",
+            "₹2,000",
+            "₹3,000",
+            "₹3,000"
+          ]
+        ]
+      },
+      "admin": {
+        "cycleHeading": "Monthly cycle",
+        "cycle": [
+          [
+            "Choose",
+            "Check eligibility by grade, pick the car and get quotes."
+          ],
+          [
+            "Lease",
+            "The company signs with the leasing firm, usually for 3 to 5 years."
+          ],
+          [
+            "Deduct",
+            "The rental comes out of your CTC each month."
+          ],
+          [
+            "Claim",
+            "Submit fuel, maintenance and driver bills within your cap."
+          ],
+          [
+            "Tax",
+            "Payroll adds the perquisite value and deducts TDS."
+          ]
+        ],
+        "situations": [
+          [
+            "Leaving before the lease ends",
+            "Check foreclosure charges and whether the lease can move to a new employer."
+          ],
+          [
+            "End of lease",
+            "Check whether you can buy the car, at what price, and the tax on it."
+          ],
+          [
+            "Unused fuel or maintenance cap",
+            "May carry forward, lapse or be paid as taxable."
+          ],
+          [
+            "Accident or total loss",
+            "Check who covers the gap after insurance."
+          ],
+          [
+            "Long leave",
+            "Check whether deductions continue and from which pay."
+          ],
+          [
+            "Relocation",
+            "Check who pays transfer and re-registration costs."
+          ],
+          [
+            "Salary or grade change",
+            "Check whether your eligibility or cap changes."
+          ]
+        ]
+      },
+      "clauses": [
+        {
+          "title": "Lease in the employer's name",
+          "text": "This page covers a car that the employer owns or hires. A car you own yourself, with costs reimbursed, is covered on the Car Fuel and Driver Benefit page."
+        },
+        {
+          "title": "Official use only",
+          "text": "If the car is used only for work, with a logbook and employer certificate, no perquisite arises. See the Car Fuel and Driver Benefit page."
+        },
+        {
+          "title": "Fixed value, whatever the cost",
+          "text": "For partly personal use, the amount added to income is fixed. It does not rise with a costlier lease rental."
+        },
+        {
+          "title": "Buying the car later",
+          "text": "If the car passes to you for less than its valued price, a further taxable benefit can arise. Confirm the valuation with payroll."
+        },
+        {
+          "title": "Where it sits in the law",
+          "text": "In the old Act this was Section 17(2) with Rule 3 of the 1962 Rules. Several sources say valuation moved to Rule 15 of the Income-tax Rules, 2026. This is not confirmed from the official text."
+        }
+      ],
+      "latestUpdate": {
+        "effectiveDate": "2026-04-01",
+        "headline": "Taxable value of a leased car and driver rose from 1 April 2026.",
+        "status": "Confirm against notified rules.",
+        "details": [
+          "Employer-paid running costs: ₹5,000 a month up to 1.6 litres and ₹7,000 above (earlier ₹1,800 and ₹2,400).",
+          "Driver: ₹3,000 a month (earlier ₹900).",
+          "One source quoted different figures above 1.6 litres, so check what your payroll applies."
+        ]
+      },
+      "example": {
+        "scenario": "A car up to 1.6 litres with a driver, partly personal use, employer pays running costs. 30% slab.",
+        "rows": [
+          {
+            "label": "Lease rental, per month",
+            "value": "₹30,000"
+          },
+          {
+            "label": "Fuel and maintenance",
+            "value": "₹8,000"
+          },
+          {
+            "label": "Driver",
+            "value": "₹12,000"
+          },
+          {
+            "label": "Taken out of taxable salary",
+            "value": "₹50,000"
+          },
+          {
+            "label": "Taxable value added back (₹5,000 + ₹3,000)",
+            "value": "₹8,000"
+          }
+        ],
+        "result": "Net reduction in taxable salary = ₹42,000 a month.",
+        "compare": "That is about ₹13,100 a month, or ₹1.57 lakh a year, in lower tax (including 4% cess). Compare the total lease cost with buying the car on a loan."
+      },
+      "documents": [
+        "Lease agreement and repayment schedule",
+        "Company car policy",
+        "Fuel, maintenance and driver bills",
+        "Logbook, if you claim official use"
+      ],
+      "watchOut": [
+        "Exit is the biggest risk. Foreclosure charges can wipe out the tax saved.",
+        "A lower tax bill does not make the car free. It is paid from your CTC.",
+        "Ask how a lower salary component affects other items in your pay.",
+        "Check the end-of-lease terms before you sign."
+      ],
+      "sources": [
+        {
+          "title": "CalcGuru: perquisite valuation, new rules 2026",
+          "url": "https://calcguru.in/perquisite-valuation-new-rules-2026/"
+        },
+        {
+          "title": "Patron Accounting: perquisite valuation rules 2026",
+          "url": "https://www.patronaccounting.com/blog/perquisite-valuation-rules-2026"
+        },
+        {
+          "title": "VahanBazaar: company car policy and tax 2026",
+          "url": "https://vahanbazaar.in/tips/fleet-company-car-policy-tax-india-vahanbazaar"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-03",
+          "type": "created",
+          "note": "Page created. Taxable car values rose from 1 April 2026."
+        }
+      ],
+      "watch": {
+        "queries": [
+          "\"car lease\" perquisite tax employee",
+          "\"company car\" lease income tax rules"
+        ],
+        "mustMention": "car lease|leased car|company car"
       }
     }
   }
