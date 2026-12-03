@@ -11,7 +11,8 @@
         "car-fuel-driver",
         "nps",
         "gifts",
-        "books"
+        "books",
+        "mobile"
       ]
     }
   ],
@@ -990,6 +991,146 @@
           "\"periodicals allowance\" income tax rules 2026"
         ],
         "mustMention": "periodical|books and"
+      }
+    },
+    "mobile": {
+      "id": "mobile",
+      "title": "Mobile Reimbursement",
+      "shortName": "Mobile reimbursement",
+      "short": "Tax-free reimbursement of your actual phone bills.",
+      "lastVerified": "2026-12-03",
+      "lastChanged": "2026-12-03",
+      "calcHeading": "How the tax-free amount is worked out",
+      "whatIsIt": "Your employer pays you back for your mobile or telephone bills, or pays the bill directly. When it is paid against actual bills, it is reported to be tax-free.",
+      "benefit": "The reimbursed amount is not added to your taxable salary, so you pay less tax. For someone in the 30% slab, every ₹10,000 reimbursed against bills instead of paid as salary saves roughly ₹3,120 in tax (including 4% cess).",
+      "whoCanClaim": [
+        "Salaried employees whose employer offers a mobile or telephone reimbursement.",
+        "Both the old and new tax regimes, according to the sources found.",
+        "Claims are usually expected to relate to official use, and your employer may allow only part of a bill."
+      ],
+      "howCalculated": {
+        "intro": "Only what is actually billed and reimbursed is tax-free.",
+        "steps": [
+          "Take your actual mobile or telephone bills.",
+          "Take the cap in your company policy, usually set by grade or role.",
+          "The reimbursement is the lower of the two. Anything paid to you beyond your bills is taxable."
+        ]
+      },
+      "table": {
+        "heading": "How the payment method changes the tax",
+        "columns": [
+          "How it is paid",
+          "Tax result"
+        ],
+        "rows": [
+          [
+            "Reimbursed against your actual bills",
+            "Not taxed"
+          ],
+          [
+            "Employer pays the bill directly",
+            "Not taxed"
+          ],
+          [
+            "Fixed monthly mobile allowance in salary, no bills",
+            "Fully taxable"
+          ]
+        ]
+      },
+      "clauses": [
+        {
+          "title": "Reimbursement against bills",
+          "text": "The tax-free treatment depends on actual bills. Without them, the amount is taxable."
+        },
+        {
+          "title": "A fixed allowance does not qualify",
+          "text": "A mobile allowance credited with your salary, whatever you spend, is taxed as salary."
+        },
+        {
+          "title": "Available in both regimes",
+          "text": "Sources explain that phone expenses are left out of perquisite valuation, so the new regime does not take the benefit away."
+        },
+        {
+          "title": "No confirmed rupee limit",
+          "text": "No fixed limit in the rules was found. The cap is your company policy, and the amount should be reasonable for your job."
+        },
+        {
+          "title": "Official use",
+          "text": "Claims are usually expected to relate to work. A family member's phone bill is risky to claim."
+        },
+        {
+          "title": "Handsets and home broadband",
+          "text": "Buying a phone is a separate matter from bill reimbursement. The treatment of home broadband has not been checked for this page."
+        },
+        {
+          "title": "Where it sits in the law",
+          "text": "The old rule was Rule 3(7)(ix) of the 1962 Rules. Several sources say it is now Rule 15 of the Income-tax Rules, 2026. This is not confirmed from the official text."
+        }
+      ],
+      "latestUpdate": {
+        "effectiveDate": "2026-04-01",
+        "headline": "No change found from 1 April 2026.",
+        "status": "Confirm against notified rules.",
+        "details": [
+          "The Income-tax Act, 2025 and the Income-tax Rules, 2026 now govern this. No change to how mobile reimbursement is treated was found.",
+          "Reimbursement against actual bills is reported to be tax-free in both regimes.",
+          "A fixed allowance paid without bills remains taxable."
+        ]
+      },
+      "example": {
+        "scenario": "Your company reimburses mobile bills up to ₹1,500 a month. You submit bills of ₹1,500 every month.",
+        "rows": [
+          {
+            "label": "A. Actual bills for the year",
+            "value": "₹18,000"
+          },
+          {
+            "label": "B. Company cap for the year",
+            "value": "₹18,000"
+          }
+        ],
+        "result": "Tax-free amount = lower of A and B = ₹18,000.",
+        "compare": "At the 30% slab this saves about ₹5,600 a year compared with receiving it as taxable salary."
+      },
+      "documents": [
+        "Monthly bills or recharge receipts",
+        "Proof of payment",
+        "Reimbursement claim form submitted to your employer",
+        "Your company's reimbursement policy"
+      ],
+      "watchOut": [
+        "Without bills the amount is taxable.",
+        "Preferably keep the connection in your own name.",
+        "Claim only what relates to your work.",
+        "Anything paid to you beyond your bills is taxable."
+      ],
+      "sources": [
+        {
+          "title": "Pluxee: mobile reimbursement tax rules 2026",
+          "url": "https://www.pluxee.in/blog/mobile-reimbursement-india-tax-rules-guidelines/"
+        },
+        {
+          "title": "CSM & Co: telephone and internet allowance",
+          "url": "https://csmllp.in/telephone-and-internet-allowance-is-it-taxable/"
+        },
+        {
+          "title": "StudyCafe: is telephone and internet allowance taxable",
+          "url": "https://studycafe.in/is-telephone-and-internet-allowance-taxable-373726.html"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-03",
+          "type": "created",
+          "note": "Page created. No change found from 1 April 2026."
+        }
+      ],
+      "watch": {
+        "queries": [
+          "\"mobile reimbursement\" tax",
+          "\"telephone allowance\" income tax rules"
+        ],
+        "mustMention": "(mobile|telephone|phone)[ -](bill|reimbursement|allowance|expense)|internet allowance"
       }
     }
   }
