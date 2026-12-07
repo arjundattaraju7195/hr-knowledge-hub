@@ -11,6 +11,7 @@
         "car-fuel-driver",
         "car-lease",
         "nps",
+        "epf",
         "gifts",
         "books",
         "mobile",
@@ -2326,6 +2327,202 @@
           "\"company car\" lease income tax rules"
         ],
         "mustMention": "car lease|leased car|company car"
+      }
+    },
+    "epf": {
+      "id": "epf",
+      "title": "Employee Provident Fund (EPF and VPF)",
+      "shortName": "EPF",
+      "short": "Monthly retirement saving by you and your employer, with tax benefits.",
+      "lastVerified": "2026-12-07",
+      "lastChanged": "2026-12-07",
+      "calcHeading": "How the contribution is worked out",
+      "whatIsIt": "EPF is a retirement saving where you and your employer both contribute every month. VPF (Voluntary PF) is extra money you choose to add from your own salary, with no employer match.",
+      "benefit": "Your employer's contribution is not taxed, within a yearly cap. In the old regime your own contribution also counts towards the ₹1.5 lakh Section 80C limit. Interest is tax-free within a limit, and withdrawal is generally tax-free after 5 years of continuous service.",
+      "whoCanClaim": [
+        "Salaried employees covered by PF through their employer.",
+        "Employer contribution and tax-free interest: both regimes, as reported.",
+        "Deduction for your own contribution: old regime only."
+      ],
+      "howCalculated": {
+        "intro": "Both sides contribute a share of PF wages (usually Basic + DA).",
+        "steps": [
+          "You contribute 12% of PF wages. VPF is any extra you choose.",
+          "Your employer also contributes 12%.",
+          "From the employer's share, 8.33% goes to the pension scheme (EPS), calculated up to the wage ceiling. The rest goes to EPF.",
+          "Your company policy decides whether PF is on actual salary or limited to the ceiling."
+        ]
+      },
+      "table": {
+        "heading": "How it is taxed",
+        "columns": [
+          "Item",
+          "Tax result"
+        ],
+        "rows": [
+          [
+            "Your contribution",
+            "Old regime: within the ₹1.5 lakh 80C limit. New regime: no deduction."
+          ],
+          [
+            "Employer contribution",
+            "Not taxed, within the combined ₹7.5 lakh a year cap with NPS and superannuation."
+          ],
+          [
+            "Interest on your contributions",
+            "Tax-free on up to ₹2.5 lakh of your own EPF + VPF a year. Interest on the excess is taxable."
+          ],
+          [
+            "Withdrawal",
+            "Generally tax-free after 5 years of continuous service. Earlier withdrawal can be taxable."
+          ]
+        ]
+      },
+      "admin": {
+        "cycleHeading": "Monthly cycle",
+        "cycle": [
+          [
+            "Enrol",
+            "Share your UAN and previous PF details at joining."
+          ],
+          [
+            "Calculate",
+            "Payroll applies 12% on PF wages."
+          ],
+          [
+            "Deduct",
+            "Your share and any VPF come out of salary."
+          ],
+          [
+            "Deposit",
+            "The employer remits both shares, usually by the 15th of the next month."
+          ],
+          [
+            "Check",
+            "Match your PF passbook with your payslips."
+          ]
+        ],
+        "situations": [
+          [
+            "Wage ceiling change",
+            "Check whether PF is on actual Basic or limited to ₹25,000, and the effect on take-home."
+          ],
+          [
+            "Wage definition",
+            "Check whether the labour codes changed which pay counts for PF."
+          ],
+          [
+            "VPF",
+            "Check when you can start, change or stop it."
+          ],
+          [
+            "Employer share",
+            "Check whether it is part of your CTC."
+          ],
+          [
+            "Changing jobs",
+            "Transfer the balance using the same UAN."
+          ],
+          [
+            "Leaving early",
+            "Check the tax effect of withdrawing before 5 years."
+          ]
+        ]
+      },
+      "clauses": [
+        {
+          "title": "Pension share is capped",
+          "text": "The 8.33% pension share is worked out only up to the wage ceiling. Pension scheme membership for people who already earned above the old ceiling needs checking."
+        },
+        {
+          "title": "Two different limits",
+          "text": "The ₹2.5 lakh limit is for interest on your own contributions. The ₹7.5 lakh limit is for employer contributions to PF, NPS and superannuation together."
+        },
+        {
+          "title": "VPF counts too",
+          "text": "VPF is added to your EPF contribution when testing the ₹2.5 lakh interest limit."
+        },
+        {
+          "title": "Five years of service",
+          "text": "Service with earlier employers can count if the PF balance was transferred."
+        },
+        {
+          "title": "Where it sits in the law",
+          "text": "PF contributions are governed by labour law (the Code on Social Security, 2020), while tax treatment is under the Income-tax Act, 2025. The exact new tax section numbers are not stated here until confirmed."
+        }
+      ],
+      "latestUpdate": {
+        "effectiveDate": "2026-09-17",
+        "headline": "PF wage ceiling raised from ₹15,000 to ₹25,000 a month.",
+        "status": "Confirm against notified rules.",
+        "details": [
+          "The higher ceiling is reported to apply from 17 September 2026, with the full month from October 2026.",
+          "Contribution rates are reported as unchanged.",
+          "The maximum pension share on the ceiling works out to about ₹2,083 a month."
+        ]
+      },
+      "example": {
+        "scenario": "Your Basic + DA is ₹40,000 a month and you are a pension scheme member.",
+        "rows": [
+          {
+            "label": "PF on actual salary: your share",
+            "value": "₹4,800"
+          },
+          {
+            "label": "Employer to pension / to EPF",
+            "value": "₹2,083 / ₹2,717"
+          },
+          {
+            "label": "PF limited to ₹25,000: your share",
+            "value": "₹3,000"
+          },
+          {
+            "label": "Employer to pension / to EPF",
+            "value": "₹2,083 / ₹917"
+          }
+        ],
+        "result": "Which applies depends on your company's policy.",
+        "compare": "In the old regime at the 30% slab, ₹57,600 a year of your own contribution saves about ₹18,000, if you have room within 80C."
+      },
+      "documents": [
+        "UAN and previous PF details",
+        "PF passbook",
+        "Payslips",
+        "VPF request form, if you choose VPF"
+      ],
+      "watchOut": [
+        "A higher PF deduction can reduce your take-home pay.",
+        "High VPF can make some interest taxable.",
+        "Withdrawing before 5 years can cost tax.",
+        "Report a missing monthly deposit to payroll quickly."
+      ],
+      "sources": [
+        {
+          "title": "SCC Online: ₹25,000 wage ceiling notified",
+          "url": "https://www.scconline.com/blog/post/2026/09/19/labour-ministry-notifies-25000-wage-ceiling-under-social-security-code/"
+        },
+        {
+          "title": "BDO: PF wage ceiling increased to ₹25,000",
+          "url": "https://www.bdo.in/en-gb/insights/alerts-updates/alert-new-epf-ceiling-hiked"
+        },
+        {
+          "title": "TaxClue: EPF and VPF under the Income-tax Act 2025",
+          "url": "https://taxclue.in/blog/provident-fund-epf-income-tax-ita-2025"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-07",
+          "type": "created",
+          "note": "Page created. PF wage ceiling reported as ₹25,000 from 17 September 2026."
+        }
+      ],
+      "watch": {
+        "queries": [
+          "EPF wage ceiling notification",
+          "EPFO \"provident fund\" rules change"
+        ],
+        "mustMention": "\\bEPFO?\\b|provident fund|\\bPF (wage|contribution|ceiling|interest|withdrawal)|\\bVPF\\b"
       }
     }
   }
