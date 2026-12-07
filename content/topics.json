@@ -13,6 +13,7 @@
         "nps",
         "epf",
         "gratuity",
+        "leave-encashment",
         "gifts",
         "books",
         "mobile",
@@ -2703,6 +2704,192 @@
           "gratuity tax exemption limit notification"
         ],
         "mustMention": "gratuity"
+      }
+    },
+    "leave-encashment": {
+      "id": "leave-encashment",
+      "title": "Leave Encashment",
+      "shortName": "Leave encashment",
+      "short": "Money paid for leave you earned but did not take.",
+      "lastVerified": "2026-12-07",
+      "lastChanged": "2026-12-07",
+      "calcHeading": "How the tax-free amount is worked out",
+      "whatIsIt": "Leave encashment is money paid for leave you earned but did not take. It can be paid during your job or when you leave.",
+      "benefit": "Encashment on resignation or retirement is tax-free up to a limit for private sector employees, reported as applying in both the old and new regimes. Government employees' encashment on leaving is fully exempt. Encashment while still employed is fully taxable.",
+      "whoCanClaim": [
+        "Private sector employees paid on resignation or retirement: exempt up to the limit.",
+        "Government employees paid on leaving: fully exempt.",
+        "Encashment during service: no exemption."
+      ],
+      "howCalculated": {
+        "intro": "For private sector employees, the tax-free amount is the lowest of four figures. Salary mainly means Basic + DA, averaged over the last 10 months.",
+        "steps": [
+          "The amount you actually receive.",
+          "10 months' average salary.",
+          "The value of unused leave, counting at most 30 days for each completed year of service.",
+          "₹25 lakh, counted across all employers in your lifetime."
+        ]
+      },
+      "table": {
+        "heading": "How it is taxed",
+        "columns": [
+          "When it is paid",
+          "Tax result"
+        ],
+        "rows": [
+          [
+            "While still employed",
+            "Fully taxable"
+          ],
+          [
+            "On resignation or retirement, private sector",
+            "Tax-free up to the limit"
+          ],
+          [
+            "On leaving, government employee",
+            "Fully tax-free"
+          ]
+        ]
+      },
+      "admin": {
+        "cycleHeading": "Leave cycle",
+        "cycle": [
+          [
+            "Earn",
+            "Leave is credited monthly or yearly."
+          ],
+          [
+            "Use",
+            "Approved leave reduces your balance."
+          ],
+          [
+            "Year end",
+            "The balance carries forward, lapses or is encashed, as policy and law allow."
+          ],
+          [
+            "Encash",
+            "Payroll pays it and deducts TDS if taxable."
+          ],
+          [
+            "Exit",
+            "Unused earned leave is paid in your final settlement."
+          ]
+        ],
+        "situations": [
+          [
+            "Which leave counts",
+            "Usually earned or privilege leave, not casual or sick leave."
+          ],
+          [
+            "Pay used",
+            "Check Basic only or gross, and the divisor (26 or 30 days)."
+          ],
+          [
+            "Carry-forward cap",
+            "Check how many days you can keep."
+          ],
+          [
+            "Encashing during service",
+            "Check how often, and the minimum balance to keep."
+          ],
+          [
+            "Notice period",
+            "Check whether leave can be adjusted against it."
+          ],
+          [
+            "Negative balance",
+            "Check whether it is recovered at exit."
+          ]
+        ]
+      },
+      "clauses": [
+        {
+          "title": "Leave rules for workers",
+          "text": "For people covered as workers under the labour codes, reports say up to 30 days carry forward, the excess can be encashed, and payment on resignation is due within 2 working days."
+        },
+        {
+          "title": "Other staff",
+          "text": "Many office and managerial staff fall under state shop laws or company policy instead. Check which applies to you."
+        },
+        {
+          "title": "Lifetime limit",
+          "text": "Exemption used with an earlier employer reduces what is left of the ₹25 lakh."
+        },
+        {
+          "title": "Where it sits in the law",
+          "text": "The exemption is under the Income-tax Act, 2025 (earlier Section 10(10AA)). The new section number is not stated here until confirmed."
+        }
+      ],
+      "latestUpdate": {
+        "effectiveDate": "2023-04-01",
+        "headline": "Tax-free limit for private sector employees is ₹25 lakh (earlier ₹3 lakh).",
+        "status": "Confirm against notified rules.",
+        "details": [
+          "No change to the limit was found under the Income-tax Act, 2025.",
+          "Labour code leave rules are reported to apply from 21 November 2025."
+        ]
+      },
+      "example": {
+        "scenario": "Average salary ₹80,000 a month, 15 years of service, 360 unused days.",
+        "rows": [
+          {
+            "label": "Amount received (₹80,000 / 30 × 360)",
+            "value": "₹9,60,000"
+          },
+          {
+            "label": "10 months' salary",
+            "value": "₹8,00,000"
+          },
+          {
+            "label": "Value of eligible leave",
+            "value": "₹9,60,000"
+          },
+          {
+            "label": "Lifetime limit",
+            "value": "₹25,00,000"
+          }
+        ],
+        "result": "Tax-free = ₹8,00,000 (the lowest figure).",
+        "compare": "The remaining ₹1,60,000 is taxable."
+      },
+      "documents": [
+        "Leave balance statement",
+        "Final settlement statement",
+        "Last 10 months' salary slips",
+        "Record of exemption claimed with earlier employers"
+      ],
+      "watchOut": [
+        "Encashing while employed gets no exemption.",
+        "Your payout can be higher than the tax-free amount.",
+        "Check lapse dates so you do not lose leave."
+      ],
+      "sources": [
+        {
+          "title": "TaxClue: leave encashment under the 2025 Act",
+          "url": "https://taxclue.in/blog/leave-encashment-taxation-income-tax-act-2025"
+        },
+        {
+          "title": "Tribune: limit raised to ₹25 lakh",
+          "url": "https://www.tribuneindia.com/news/business/income-tax-exemption-limit-for-leave-encashment-upon-retirement-for-salaried-employees-hiked-to-rs-25-lakh-511218"
+        },
+        {
+          "title": "CalcGuru: annual leave under the OSH Code",
+          "url": "https://calcguru.in/annual-leave-calculator-osh-code/"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-07",
+          "type": "created",
+          "note": "Page created."
+        }
+      ],
+      "watch": {
+        "queries": [
+          "leave encashment tax exemption limit",
+          "leave encashment rules labour code India"
+        ],
+        "mustMention": "leave encashment|encash(ment of)? leave"
       }
     }
   }
