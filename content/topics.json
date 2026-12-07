@@ -14,6 +14,7 @@
         "epf",
         "gratuity",
         "leave-encashment",
+        "standard-deduction",
         "gifts",
         "books",
         "mobile",
@@ -2890,6 +2891,165 @@
           "leave encashment rules labour code India"
         ],
         "mustMention": "leave encashment|encash(ment of)? leave"
+      }
+    },
+    "standard-deduction": {
+      "id": "standard-deduction",
+      "title": "Standard Deduction",
+      "shortName": "Standard deduction",
+      "short": "A flat amount taken off your salary before tax, with no proof needed.",
+      "lastVerified": "2026-12-07",
+      "lastChanged": "2026-12-07",
+      "calcHeading": "How it is applied",
+      "whatIsIt": "The standard deduction is a flat amount subtracted from your salary income before tax. You do not need to spend anything or submit proof.",
+      "benefit": "It lowers your taxable salary by ₹75,000 in the new regime or ₹50,000 in the old regime. In the new regime, taxable income up to ₹12 lakh generally pays no tax because of the rebate, which means salary of up to about ₹12.75 lakh if you have no other income. Special-rate income such as capital gains is treated differently.",
+      "whoCanClaim": [
+        "Salaried employees, in both regimes.",
+        "Pensioners receiving pension from a former employer.",
+        "Family pension has a different deduction."
+      ],
+      "howCalculated": {
+        "intro": "Subtract the amount for your regime from your salary.",
+        "steps": [
+          "Take your salary income for the year.",
+          "Subtract ₹75,000 (new regime) or ₹50,000 (old regime).",
+          "It cannot be more than your salary.",
+          "It is given once a year, even if you had two employers."
+        ]
+      },
+      "table": {
+        "heading": "Amount a year",
+        "columns": [
+          "Regime",
+          "Deduction"
+        ],
+        "rows": [
+          [
+            "New",
+            "₹75,000"
+          ],
+          [
+            "Old",
+            "₹50,000"
+          ]
+        ]
+      },
+      "admin": {
+        "cycleHeading": "Yearly cycle",
+        "cycle": [
+          [
+            "Declare regime",
+            "Tell payroll old or new at the start of the year."
+          ],
+          [
+            "Apply",
+            "Payroll deducts the amount automatically when estimating your tax."
+          ],
+          [
+            "Spread",
+            "The benefit shows through your monthly TDS."
+          ],
+          [
+            "Certificate",
+            "Your TDS certificate shows it."
+          ],
+          [
+            "File",
+            "Check it appears once in your return."
+          ]
+        ],
+        "situations": [
+          [
+            "Changed jobs mid-year",
+            "Both employers may give it, so tax can fall short. Share previous salary details with the new employer."
+          ],
+          [
+            "Wrong regime applied",
+            "The amount differs by ₹25,000."
+          ],
+          [
+            "Joined mid-year",
+            "It is not reduced for part of a year, up to your salary."
+          ],
+          [
+            "Pension",
+            "Check whether yours is a former-employer pension or a family pension."
+          ]
+        ]
+      },
+      "clauses": [
+        {
+          "title": "No proof needed",
+          "text": "No bills or declarations are required for this deduction."
+        },
+        {
+          "title": "Rebate is separate",
+          "text": "The zero-tax limit comes from the rebate, not from the standard deduction itself."
+        },
+        {
+          "title": "Where it sits in the law",
+          "text": "It is under the Income-tax Act, 2025 (earlier Section 16(ia)). The new section number is not stated here until confirmed."
+        }
+      ],
+      "latestUpdate": {
+        "effectiveDate": "2024-04-01",
+        "headline": "New regime standard deduction rose from ₹50,000 to ₹75,000.",
+        "status": "Confirm against notified rules.",
+        "details": [
+          "Budget 2026 is reported to have made no change.",
+          "The old regime amount stays ₹50,000."
+        ]
+      },
+      "example": {
+        "scenario": "Salary ₹18,00,000 a year in the new regime.",
+        "rows": [
+          {
+            "label": "Salary",
+            "value": "₹18,00,000"
+          },
+          {
+            "label": "Standard deduction",
+            "value": "₹75,000"
+          },
+          {
+            "label": "Taxable salary",
+            "value": "₹17,25,000"
+          }
+        ],
+        "result": "Tax saved is about ₹15,600.",
+        "compare": "That is ₹75,000 at the 20% slab, including 4% cess."
+      },
+      "documents": [
+        "Previous employer's salary and TDS details, if you changed jobs",
+        "TDS certificate"
+      ],
+      "watchOut": [
+        "Do not count it twice after a job change.",
+        "Check which regime payroll has applied."
+      ],
+      "sources": [
+        {
+          "title": "Humaine: standard deduction 2026-27",
+          "url": "https://humainone.in/income-tax/standard-deduction/"
+        },
+        {
+          "title": "Bajaj Finserv: changes for FY 2026-27",
+          "url": "https://www.bajajfinserv.in/income-tax-changes-for-fy-2026-27"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-07",
+          "type": "created",
+          "note": "Page created."
+        }
+      ],
+      "watch": {
+        "queries": [
+          "standard deduction salaried employees change",
+          "standard deduction new tax regime budget India"
+        ],
+        "mustMention": "standard deduction"
       }
     }
   }
