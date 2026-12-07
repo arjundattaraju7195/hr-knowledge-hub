@@ -157,7 +157,7 @@
           "\"HRA exemption\"",
           "\"house rent allowance\" income tax"
         ],
-        "mustMention": "\bHRA\b|house rent allowance"
+        "mustMention": "\\bHRA\\b|house rent allowance"
       },
       "admin": {
         "cycleHeading": "Monthly cycle",
@@ -328,7 +328,7 @@
           "\"children education allowance\" tax",
           "\"hostel allowance\" tax exemption"
         ],
-        "mustMention": "education allowance|hostel allowance|\bCEA\b"
+        "mustMention": "education allowance|hostel allowance|\\bCEA\\b"
       },
       "admin": {
         "cycleHeading": "Monthly cycle",
@@ -503,7 +503,7 @@
           "\"leave travel allowance\" tax",
           "\"leave travel concession\" income tax rules"
         ],
-        "mustMention": "leave travel|\bLTA\b|\bLTC\b"
+        "mustMention": "leave travel|\\bLTA\\b|\\bLTC\\b"
       },
       "admin": {
         "cycleHeading": "Claim cycle",
@@ -926,7 +926,7 @@
           "NPS employer contribution tax deduction",
           "\"80CCD\" NPS tax 2026"
         ],
-        "mustMention": "\bNPS\b|80CCD|National Pension"
+        "mustMention": "\\bNPS\\b|80CCD|National Pension"
       },
       "admin": {
         "cycleHeading": "Monthly cycle",
@@ -1137,7 +1137,7 @@
           "employer gift voucher tax limit 15,000",
           "employee gift tax-free Income-tax Rules 2026"
         ],
-        "mustMention": "gift"
+        "mustMention": "^(?!.*(\\bestate\\b|\\bIRS\\b|inheritance|lifetime exemption)).*gift"
       },
       "admin": {
         "cycleHeading": "Yearly cycle",
