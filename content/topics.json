@@ -15,6 +15,7 @@
         "gratuity",
         "leave-encashment",
         "standard-deduction",
+        "health-medical",
         "gifts",
         "books",
         "mobile",
@@ -3050,6 +3051,196 @@
           "standard deduction new tax regime budget India"
         ],
         "mustMention": "standard deduction"
+      }
+    },
+    "health-medical": {
+      "id": "health-medical",
+      "title": "Health Insurance and Medical Benefits",
+      "shortName": "Health and medical",
+      "short": "Health cover, treatment and medical loans provided by your employer.",
+      "lastVerified": "2026-12-07",
+      "lastChanged": "2026-12-07",
+      "calcHeading": "How the tax saving is worked out",
+      "whatIsIt": "Health cover or medical help your employer provides, such as a group insurance policy, reimbursements or a medical loan.",
+      "benefit": "The premium your employer pays for your group health cover is not taxed. Some treatment and medical loans are also exempt. If you pay part of the premium yourself, that part can be claimed under Section 80D (old regime numbering) in the old regime only.",
+      "whoCanClaim": [
+        "Salaried employees receiving these benefits from their employer.",
+        "Your own premium share: deduction in the old regime only.",
+        "You cannot claim a deduction for what your employer paid."
+      ],
+      "howCalculated": {
+        "intro": "Separate what the employer pays from what you pay.",
+        "steps": [
+          "Employer-paid group premium: not added to your income.",
+          "Your own share, for example to add parents: claim under 80D in the old regime.",
+          "Typical 80D limits are ₹25,000, or ₹50,000 for senior citizens.",
+          "Cash medical allowance is added to taxable salary."
+        ]
+      },
+      "table": {
+        "heading": "How each benefit is taxed",
+        "columns": [
+          "Benefit",
+          "Tax result"
+        ],
+        "rows": [
+          [
+            "Group health insurance premium paid by employer",
+            "Not taxed"
+          ],
+          [
+            "Treatment in the employer's own, government or approved hospitals",
+            "Exempt, subject to conditions"
+          ],
+          [
+            "Cash medical allowance",
+            "Taxable"
+          ],
+          [
+            "General medical bill reimbursement",
+            "Generally taxable"
+          ],
+          [
+            "Interest-free loan up to ₹2 lakh in total",
+            "No tax on the interest benefit"
+          ],
+          [
+            "Loan for listed serious diseases",
+            "Exempt even above ₹2 lakh, except any part repaid by insurance"
+          ]
+        ]
+      },
+      "admin": {
+        "cycleHeading": "Policy cycle",
+        "cycle": [
+          [
+            "Enrol",
+            "Add dependants at joining or in the yearly window."
+          ],
+          [
+            "Contribute",
+            "Your share, if any, is deducted from salary."
+          ],
+          [
+            "Use",
+            "Cashless at network hospitals, or pay and claim."
+          ],
+          [
+            "Claim",
+            "Submit bills to the insurer or TPA within the deadline."
+          ],
+          [
+            "Renew",
+            "The policy renews yearly and terms can change."
+          ]
+        ],
+        "situations": [
+          [
+            "Who is covered",
+            "Check spouse, children, parents or in-laws."
+          ],
+          [
+            "Newborn or marriage",
+            "Check the deadline to add them."
+          ],
+          [
+            "Limits",
+            "Check sum insured, room rent cap and co-pay."
+          ],
+          [
+            "Waiting periods",
+            "Check maternity and existing illnesses."
+          ],
+          [
+            "Claim deadline",
+            "Check days allowed after discharge."
+          ],
+          [
+            "Leaving the company",
+            "Check when cover ends and whether you can convert it to your own policy."
+          ],
+          [
+            "Top-up",
+            "Check whether you can buy extra cover."
+          ]
+        ]
+      },
+      "clauses": [
+        {
+          "title": "Approved schemes",
+          "text": "The premium exemption is reported to require a scheme approved by the Central Government or IRDAI."
+        },
+        {
+          "title": "Treatment abroad",
+          "text": "Rules for treatment outside India are not stated here until confirmed."
+        },
+        {
+          "title": "Where it sits in the law",
+          "text": "These are under the Income-tax Act, 2025 and the Income-tax Rules, 2026. The new section and rule numbers are not stated here until confirmed."
+        }
+      ],
+      "latestUpdate": {
+        "effectiveDate": "2026-04-01",
+        "headline": "Interest-free employer loan limit raised from ₹20,000 to ₹2 lakh.",
+        "status": "Confirm against notified rules.",
+        "details": [
+          "Loans for listed serious diseases are reported as exempt even above that limit.",
+          "Any part repaid by medical insurance loses that exemption."
+        ]
+      },
+      "example": {
+        "scenario": "Your employer pays ₹12,000 for your cover and you pay ₹20,000 to add your senior citizen parents. Old regime, 30% slab.",
+        "rows": [
+          {
+            "label": "Employer-paid premium",
+            "value": "₹12,000, not taxed"
+          },
+          {
+            "label": "Your share, claimed under 80D",
+            "value": "₹20,000"
+          }
+        ],
+        "result": "Tax saved is about ₹6,240.",
+        "compare": "In the new regime there is no deduction for your share."
+      },
+      "documents": [
+        "Policy handbook and e-cards",
+        "Premium deduction shown on payslips",
+        "Hospital bills and discharge summary",
+        "Loan agreement, for a medical loan"
+      ],
+      "watchOut": [
+        "Company cover usually ends when you leave. Consider your own policy.",
+        "Late addition of a dependant can mean no cover until renewal.",
+        "A cash medical allowance is not tax-free."
+      ],
+      "sources": [
+        {
+          "title": "TaxGuru: salary provisions, employer premium and hospital treatment",
+          "url": "https://taxguru.in/income-tax/provisions-relating-income-chargeable-head-salaries-income-tax-act-2026.html"
+        },
+        {
+          "title": "Plum: 80D and group health insurance",
+          "url": "https://www.plumhq.com/blog/section-80d-group-health-insurance"
+        },
+        {
+          "title": "A2Z Taxcorp: perquisite valuation in the 2026 Rules",
+          "url": "https://a2ztaxcorp.net/cbdt-updates-perquisite-valuation-for-salaried-employees-in-new-income-tax-rules-2026/"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-07",
+          "type": "created",
+          "note": "Page created. Employer loan limit reported as ₹2 lakh from 1 April 2026."
+        }
+      ],
+      "watch": {
+        "queries": [
+          "employer health insurance tax perquisite India",
+          "employer medical loan perquisite exemption rules India"
+        ],
+        "mustMention": "group (health|medical)|employer.*(health|medical)|(health|medical).*perquisite|\\b80D\\b"
       }
     }
   }
