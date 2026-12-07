@@ -1,6 +1,8 @@
 # HR Knowledge Hub
 
-Static site (no build step). Content lives in `content/topics.json`.
+Static site (no build step). Edit content in `content/topics.json`; the app reads it from Supabase and falls back to that file.
+`.github/workflows/sync-supabase.yml` copies it to Supabase (needs the repository secret `SUPABASE_SECRET_KEY`).
+`scripts/make-sql.mjs` rebuilds `supabase/setup.sql` for a fresh project.
 
 - Run locally: `python -m http.server 8123` then open http://localhost:8123
 - Add a topic: add an entry under `topics`, and its id to a category's `topics` list.

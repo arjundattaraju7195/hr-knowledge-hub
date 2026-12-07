@@ -161,7 +161,28 @@ function route() {
   window.scrollTo(0, 0);
 }
 
-fetch("content/topics.json", { cache: "no-cache" })
-  .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+// Content comes from Supabase. The publishable key is public by design: access rules allow reading only.
+const SUPABASE_URL = "https://ejqgeemsqrkwrimmpzdh.supabase.co";
+const SUPABASE_KEY = "sb_publishable_ibJoEaIafevoUPPYcixAGw_35QRVgxD";
+
+function getJson(url, options) {
+  return fetch(url, options).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
+}
+
+function fromSupabase() {
+  const rows = table => getJson(SUPABASE_URL + "/rest/v1/" + table + "?select=data&order=position",
+    { headers: { apikey: SUPABASE_KEY }, cache: "no-cache", signal: AbortSignal.timeout(6000) });
+  return Promise.all([rows("categories"), rows("topics")]).then(([categories, topics]) => {
+    if (!categories.length || !topics.length) throw new Error("no content in database");
+    return { categories: categories.map(r => r.data), topics: Object.fromEntries(topics.map(r => [r.data.id, r.data])) };
+  });
+}
+
+// If the database is unreachable (free projects can pause), use the copy shipped with the site.
+fromSupabase()
+  .catch(e => {
+    console.warn("Supabase unavailable, using the bundled copy:", e.message);
+    return getJson("content/topics.json", { cache: "no-cache" });
+  })
   .then(d => { DATA = d; window.addEventListener("hashchange", route); route(); })
-  .catch(e => render(h("p", {}, "Could not load content: " + e.message + ". Open this through a web server, not by double-clicking the file.")));
+  .catch(e => render(h("p", {}, "Could not load content: " + e.message + ". Please refresh in a moment.")));

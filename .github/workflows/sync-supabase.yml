@@ -1,0 +1,25 @@
+name: Sync content to Supabase
+
+on:
+  push:
+    branches: [main]
+    paths: ["content/topics.json", "scripts/sync-supabase.mjs", ".github/workflows/sync-supabase.yml"]
+  schedule:
+    - cron: "0 21 * * *"   # daily; regular activity also helps keep the free project from pausing
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Copy content into Supabase
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: node scripts/sync-supabase.mjs
