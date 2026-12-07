@@ -12,6 +12,7 @@
         "car-lease",
         "nps",
         "epf",
+        "gratuity",
         "gifts",
         "books",
         "mobile",
@@ -2523,6 +2524,185 @@
           "EPFO \"provident fund\" rules change"
         ],
         "mustMention": "\\bEPFO?\\b|provident fund|\\bPF (wage|contribution|ceiling|interest|withdrawal)|\\bVPF\\b"
+      }
+    },
+    "gratuity": {
+      "id": "gratuity",
+      "title": "Gratuity",
+      "shortName": "Gratuity",
+      "short": "A lump sum from your employer when you leave after long service.",
+      "lastVerified": "2026-12-07",
+      "lastChanged": "2026-12-07",
+      "calcHeading": "How gratuity is worked out",
+      "whatIsIt": "Gratuity is a lump sum your employer pays when you leave, as a reward for long service. It generally applies to employers with 10 or more employees.",
+      "benefit": "Gratuity is tax-free up to a limit, reported as applying in both the old and new regimes. For private sector employees the tax-free amount is the lowest of the gratuity received, the formula amount and ₹20 lakh across your lifetime. Government employees' gratuity is fully exempt.",
+      "whoCanClaim": [
+        "Permanent employees: after 5 years of continuous service.",
+        "Fixed-term employees: after 1 year, paid in proportion.",
+        "On death or disablement: no minimum service."
+      ],
+      "howCalculated": {
+        "intro": "Last monthly wages × 15 / 26 × years of service.",
+        "steps": [
+          "Take your last monthly wages: Basic + DA.",
+          "Under the labour codes, if excluded allowances exceed 50% of total pay, add the excess back to wages.",
+          "Count years of service. A final part-year of more than 6 months usually counts as a full year.",
+          "Multiply wages by 15, divide by 26, then multiply by the years."
+        ]
+      },
+      "table": {
+        "heading": "Service needed",
+        "columns": [
+          "Situation",
+          "Service needed"
+        ],
+        "rows": [
+          [
+            "Permanent employee",
+            "5 years of continuous service"
+          ],
+          [
+            "Fixed-term employee",
+            "1 year, paid in proportion"
+          ],
+          [
+            "Death or disablement",
+            "No minimum"
+          ]
+        ]
+      },
+      "admin": {
+        "cycleHeading": "From joining to payment",
+        "cycle": [
+          [
+            "Nominate",
+            "File your nomination form."
+          ],
+          [
+            "Provide",
+            "The employer usually sets money aside, often shown in CTC at about 4.81% of Basic."
+          ],
+          [
+            "Exit",
+            "You apply, and HR confirms service and wages."
+          ],
+          [
+            "Pay",
+            "Due within 30 days, with interest if late."
+          ],
+          [
+            "Tax",
+            "The taxable part, if any, has TDS deducted."
+          ]
+        ],
+        "situations": [
+          [
+            "Leaving just short of 5 years",
+            "Some court rulings accept 4 years and 240 days, but employers differ."
+          ],
+          [
+            "Gratuity shown in CTC",
+            "You do not receive it if you do not qualify."
+          ],
+          [
+            "More generous scheme",
+            "Check whether it pays above the legal formula, and how the excess is taxed."
+          ],
+          [
+            "Group company transfer",
+            "Check whether earlier service carries over."
+          ],
+          [
+            "Long unpaid leave or break",
+            "Check whether service stays continuous."
+          ],
+          [
+            "Dismissal for misconduct",
+            "Check when it can be withheld."
+          ]
+        ]
+      },
+      "clauses": [
+        {
+          "title": "Lifetime tax-free limit",
+          "text": "The ₹20 lakh limit is counted across all employers, not per job."
+        },
+        {
+          "title": "Short fixed-term contracts",
+          "text": "A contract of 11 months that ends on schedule is reported as not qualifying."
+        },
+        {
+          "title": "Where it sits in the law",
+          "text": "Payment is governed by the Code on Social Security, 2020. The tax exemption is under the Income-tax Act, 2025 (earlier Section 10(10)). The new section number is not stated here until confirmed."
+        }
+      ],
+      "latestUpdate": {
+        "effectiveDate": "2025-11-21",
+        "headline": "Labour codes added a 1-year rule for fixed-term staff and a new wage definition.",
+        "status": "Confirm against notified rules.",
+        "details": [
+          "Fixed-term employees can receive gratuity after 1 year.",
+          "Permanent employees still need 5 years.",
+          "The wider wage definition can raise the gratuity amount."
+        ]
+      },
+      "example": {
+        "scenario": "Your wages are ₹60,000 a month and you leave after 7 years 8 months.",
+        "rows": [
+          {
+            "label": "Monthly wages",
+            "value": "₹60,000"
+          },
+          {
+            "label": "Years counted",
+            "value": "8"
+          },
+          {
+            "label": "Calculation",
+            "value": "₹60,000 × 15 / 26 × 8"
+          }
+        ],
+        "result": "Gratuity = ₹2,76,923.",
+        "compare": "This is within the ₹20 lakh limit, so it is tax-free if you have not used the limit earlier."
+      },
+      "documents": [
+        "Nomination form",
+        "Gratuity application on exit",
+        "Proof of service dates",
+        "Last salary slips"
+      ],
+      "watchOut": [
+        "Leaving before qualifying means no gratuity, even if it was shown in your CTC.",
+        "Check which pay your employer treats as wages.",
+        "Keep your nomination up to date."
+      ],
+      "sources": [
+        {
+          "title": "Patron Accounting: 1-year rule for fixed-term employees",
+          "url": "https://www.patronaccounting.com/blog/gratuity-calculation-2026-one-year-rule-fixed-term-employees"
+        },
+        {
+          "title": "RetireWise: wage rule and payout",
+          "url": "https://www.retirewise.in/gratuity-meaning-calculation/"
+        },
+        {
+          "title": "TaxClue: gratuity exemption under the 2025 Act",
+          "url": "https://taxclue.in/blog/gratuity-taxation-exemption-income-tax-act-2025"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-07",
+          "type": "created",
+          "note": "Page created."
+        }
+      ],
+      "watch": {
+        "queries": [
+          "gratuity rules change India employees",
+          "gratuity tax exemption limit notification"
+        ],
+        "mustMention": "gratuity"
       }
     }
   }
