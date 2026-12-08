@@ -29,7 +29,22 @@
       "title": "Benefit guides",
       "blurb": "Terms, calculations and red flags for each employee benefit.",
       "topics": [
-        "guide-group-health"
+        "guide-group-health",
+        "guide-parental-topup",
+        "guide-accident",
+        "guide-term-life",
+        "guide-edli",
+        "guide-wellness-opd",
+        "guide-parenthood",
+        "guide-car-lease",
+        "guide-meal-card",
+        "guide-devices",
+        "guide-corporate-nps",
+        "guide-loans",
+        "guide-esop-rsu",
+        "guide-leave",
+        "guide-relocation",
+        "guide-learning"
       ]
     }
   ],
@@ -3510,6 +3525,2217 @@
         {
           "title": "Edify: group health premium and claim ratio",
           "url": "https://edifybrokers.com/group-health-insurance-premium-cost-india/"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-parental-topup": {
+      "id": "guide-parental-topup",
+      "title": "Parental and Top-up Cover",
+      "shortName": "Parental and top-up",
+      "short": "Extra health cover for parents and family, often paid by you.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "Health cover you can add beyond the basic company policy: for your parents, or as extra cover for your family. It is often optional and partly or fully paid by you. If your parents are insurable, a personal policy for them is worth comparing, because company cover can change at renewal or end when you leave.",
+      "terms": [
+        {
+          "term": "Parental cover",
+          "meaning": "Health insurance for your parents, and sometimes parents-in-law, through your employer's plan.",
+          "why": "A separate sum insured is better, so a parent's surgery does not use up your children's cover."
+        },
+        {
+          "term": "Voluntary (employee-paid) cover",
+          "meaning": "Cover you choose to buy through the company. The premium is usually deducted from salary, in one go or monthly."
+        },
+        {
+          "term": "Enrolment window",
+          "meaning": "The short period when you can add parents, usually at joining or at renewal.",
+          "why": "Miss it and you may wait a year."
+        },
+        {
+          "term": "Mid-year addition",
+          "meaning": "Adding someone during the year, usually allowed only for events like marriage or childbirth."
+        },
+        {
+          "term": "Parent set rule",
+          "meaning": "Some plans make you cover both parents or both in-laws, not one from each side."
+        },
+        {
+          "term": "Loading",
+          "meaning": "An extra charge on the premium, for example for age or high past claims."
+        },
+        {
+          "term": "Lock-in",
+          "meaning": "A rule that you stay enrolled, or pay the full year's premium, even if you resign.",
+          "why": "Ask whether you get a pro-rata refund."
+        },
+        {
+          "term": "Co-pay and sub-limits",
+          "meaning": "Your share of each claim, and caps on particular treatments. Both are often stricter for parents."
+        },
+        {
+          "term": "Top-up",
+          "meaning": "Extra cover that starts only after one claim crosses a threshold."
+        },
+        {
+          "term": "Super top-up",
+          "meaning": "Extra cover that starts after the year's total claims cross a threshold. Usually the more useful one."
+        },
+        {
+          "term": "Threshold (deductible)",
+          "meaning": "The amount your base cover or your pocket must handle first.",
+          "why": "Ideally it equals your base sum insured, so there is no gap."
+        },
+        {
+          "term": "Portability and continuity",
+          "meaning": "Whether you can keep the cover, and the waiting periods already served, after leaving.",
+          "why": "Do not assume you can for company add-ons."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "What parent cover really costs",
+          "formula": "Group policies still carry 18% GST. Individual health policies are reported exempt since 22 September 2025.",
+          "rows": [
+            {
+              "label": "Premium",
+              "value": "₹30,000"
+            },
+            {
+              "label": "GST at 18%",
+              "value": "₹5,400"
+            }
+          ],
+          "result": "You pay ₹35,400 a year"
+        },
+        {
+          "title": "A claim with a sub-limit and co-pay",
+          "formula": "The order in which limits apply can differ by policy.",
+          "rows": [
+            {
+              "label": "Knee surgery bill",
+              "value": "₹3,00,000"
+            },
+            {
+              "label": "Sub-limit allows",
+              "value": "₹2,00,000"
+            },
+            {
+              "label": "Less 20% co-pay",
+              "value": "₹40,000"
+            },
+            {
+              "label": "Insurer pays",
+              "value": "₹1,60,000"
+            }
+          ],
+          "result": "You pay ₹1,40,000"
+        },
+        {
+          "title": "Top-up against super top-up",
+          "formula": "Threshold ₹5 lakh, two claims of ₹4 lakh in one year.",
+          "rows": [
+            {
+              "label": "Top-up pays",
+              "value": "Nothing"
+            },
+            {
+              "label": "Super top-up pays",
+              "value": "₹3 lakh"
+            }
+          ]
+        },
+        {
+          "title": "Tax saving, old regime only",
+          "formula": "Deduction on premium you pay for parents: up to ₹25,000, or ₹50,000 if a parent is 60 or older. 31.2% tax rate.",
+          "rows": [
+            {
+              "label": "Senior parents, ₹35,400 paid",
+              "value": "saves about ₹11,045"
+            },
+            {
+              "label": "Parents under 60, ₹25,000 counts",
+              "value": "saves ₹7,800"
+            }
+          ],
+          "result": "Premium paid by your employer does not count"
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "Co-pay of 20% or more",
+          "why": "Large bills stay with you. Market rule of thumb, not a legal limit.",
+          "ask": "What is the co-pay for parents?"
+        },
+        {
+          "sign": "Small sum insured shared by two parents",
+          "why": "One admission can use it up.",
+          "ask": "Is there a separate amount for each?"
+        },
+        {
+          "sign": "Sub-limits on joint, heart or eye treatment",
+          "why": "These are common at older ages.",
+          "ask": "Which treatments are capped?"
+        },
+        {
+          "sign": "Existing illnesses not covered from day one",
+          "why": "The main reason to buy the cover is lost.",
+          "ask": "Are waiting periods waived?"
+        },
+        {
+          "sign": "Premium close to an individual policy's price",
+          "why": "The company plan may not be worth it.",
+          "ask": "What is the final premium with GST?"
+        },
+        {
+          "sign": "No refund if you leave",
+          "why": "You pay for cover you lose.",
+          "ask": "Is there a pro-rata refund?"
+        },
+        {
+          "sign": "Threshold higher than your base cover",
+          "why": "You pay the gap yourself.",
+          "ask": "What is the threshold?"
+        }
+      ],
+      "questions": [
+        "Do parents have a separate sum insured?",
+        "What are the co-pay, sub-limits and waiting periods?",
+        "What is the final premium with GST, and how is it deducted?",
+        "Is there a refund if I resign?",
+        "Is the extra cover a top-up or a super top-up?",
+        "Will I get a premium certificate for tax?"
+      ],
+      "sources": [
+        {
+          "title": "Ditto: GST on group health insurance",
+          "url": "https://joinditto.in/articles/health-insurance/gst-on-group-health-insurance/"
+        },
+        {
+          "title": "Plum: 80D and group health insurance",
+          "url": "https://www.plumhq.com/blog/section-80d-group-health-insurance"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-accident": {
+      "id": "guide-accident",
+      "title": "Group Personal Accident Insurance",
+      "shortName": "Accident cover",
+      "short": "Pays for death or disability caused by an accident.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "A policy that pays a lump sum if an accident causes death or disability, and sometimes a weekly amount while you cannot work. It does not cover illness. Percentages and limits below are examples: your policy schedule decides.",
+      "terms": [
+        {
+          "term": "Accident",
+          "meaning": "A sudden, external, visible event that causes injury. A heart attack or an illness is usually not an accident."
+        },
+        {
+          "term": "Capital sum insured",
+          "meaning": "The main cover amount, often a multiple of salary. Disability payments are a percentage of it."
+        },
+        {
+          "term": "Accidental death benefit",
+          "meaning": "Paid to your nominee if you die because of an accident, usually the full sum insured."
+        },
+        {
+          "term": "Permanent total disability (PTD)",
+          "meaning": "A permanent injury that stops you working altogether, such as losing both eyes or two limbs. Usually pays 100% or more."
+        },
+        {
+          "term": "Permanent partial disability (PPD)",
+          "meaning": "A permanent loss of part of your body or its use. Pays a listed percentage."
+        },
+        {
+          "term": "Temporary total disability (TTD)",
+          "meaning": "You cannot work for a while but will recover. Pays a weekly amount.",
+          "why": "Often missing from cheaper policies."
+        },
+        {
+          "term": "Disability schedule",
+          "meaning": "The table listing the percentage paid for each type of injury."
+        },
+        {
+          "term": "Medical expenses extension",
+          "meaning": "Pays some accident treatment costs, usually as a small share of the claim."
+        },
+        {
+          "term": "24x7 and worldwide cover",
+          "meaning": "Whether you are covered outside work hours and outside India."
+        },
+        {
+          "term": "Nominee",
+          "meaning": "The person who receives the money if you die.",
+          "why": "Update it after marriage or childbirth."
+        },
+        {
+          "term": "Exclusions",
+          "meaning": "Commonly self-injury, drunk driving, hazardous sports and war."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "Partial disability",
+          "formula": "Sum insured × percentage in the schedule",
+          "rows": [
+            {
+              "label": "Sum insured",
+              "value": "₹30 lakh"
+            },
+            {
+              "label": "Example: loss of one eye at 50%",
+              "value": "₹15 lakh"
+            }
+          ],
+          "result": "Lump sum of ₹15 lakh"
+        },
+        {
+          "title": "Weekly benefit while recovering",
+          "formula": "Example terms: 1% of sum insured a week, capped at ₹10,000, after you cannot work.",
+          "rows": [
+            {
+              "label": "1% of ₹30 lakh",
+              "value": "₹30,000"
+            },
+            {
+              "label": "Cap applies",
+              "value": "₹10,000"
+            },
+            {
+              "label": "10 weeks off work",
+              "value": "₹1,00,000"
+            }
+          ],
+          "result": "The cap, not the percentage, decides"
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "No temporary disability benefit",
+          "why": "Most accidents are temporary, so you get nothing while off work.",
+          "ask": "Is TTD covered, and what is the weekly cap?"
+        },
+        {
+          "sign": "Cover only while on duty",
+          "why": "Home, travel and weekend accidents are missed.",
+          "ask": "Is it 24x7?"
+        },
+        {
+          "sign": "Sum insured under about 3 times yearly salary",
+          "why": "Too small for a lifelong disability. Market rule of thumb, not a legal limit.",
+          "ask": "How is the sum insured set?"
+        },
+        {
+          "sign": "Disability schedule not shared",
+          "why": "You cannot know what an injury pays.",
+          "ask": "Can I see the schedule?"
+        },
+        {
+          "sign": "Nominee not recorded",
+          "why": "Delays payment to your family.",
+          "ask": "Whom have I nominated?"
+        }
+      ],
+      "questions": [
+        "What is the sum insured?",
+        "Are PTD, PPD and TTD all covered?",
+        "Is cover 24x7 and worldwide?",
+        "What is the deadline to report an accident?",
+        "What is excluded?",
+        "Can I buy more cover?"
+      ],
+      "sources": [],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-term-life": {
+      "id": "guide-term-life",
+      "title": "Group Term Life Insurance",
+      "shortName": "Term life",
+      "short": "Pays your family a lump sum if you die while employed.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "Life insurance your employer buys for staff. It pays your nominee if you die during employment, from any covered cause. It builds no savings and normally ends when you leave.",
+      "terms": [
+        {
+          "term": "Sum assured",
+          "meaning": "The amount paid on death, often a multiple of CTC or a fixed amount by grade."
+        },
+        {
+          "term": "Free cover limit (FCL)",
+          "meaning": "The cover given without medical tests. Cover above it needs health checks.",
+          "why": "If you skip the tests, you may get only the free limit."
+        },
+        {
+          "term": "Medical underwriting",
+          "meaning": "The insurer's health assessment before accepting higher cover."
+        },
+        {
+          "term": "Actively-at-work condition",
+          "meaning": "Cover starts only if you are at work, not on sick leave, on the start date."
+        },
+        {
+          "term": "Nominee",
+          "meaning": "Who receives the money. For a minor nominee, name an appointee too.",
+          "why": "An outdated nominee causes disputes."
+        },
+        {
+          "term": "Exclusions",
+          "meaning": "Causes not paid. Check the suicide clause in particular."
+        },
+        {
+          "term": "Critical illness rider",
+          "meaning": "An add-on that pays a lump sum on diagnosis of listed serious illnesses."
+        },
+        {
+          "term": "Accelerated and additional rider",
+          "meaning": "Accelerated: the payout comes out of the death cover. Additional: it is paid on top."
+        },
+        {
+          "term": "Voluntary top-up",
+          "meaning": "Extra cover you buy through the company."
+        },
+        {
+          "term": "Conversion option",
+          "meaning": "A right, if offered, to move to a personal policy when you leave."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "How much cover you may need",
+          "formula": "Yearly family spending × years of support + loans − savings",
+          "rows": [
+            {
+              "label": "₹8 lakh a year for 15 years",
+              "value": "₹1.2 crore"
+            },
+            {
+              "label": "Add home loan",
+              "value": "₹40 lakh"
+            },
+            {
+              "label": "Less savings",
+              "value": "₹20 lakh"
+            }
+          ],
+          "result": "Need: about ₹1.4 crore (ignores inflation and returns)"
+        },
+        {
+          "title": "The gap against company cover",
+          "formula": "Need − company cover",
+          "rows": [
+            {
+              "label": "Need",
+              "value": "₹1.4 crore"
+            },
+            {
+              "label": "Company cover (3 × ₹20 lakh CTC)",
+              "value": "₹60 lakh"
+            }
+          ],
+          "result": "Gap: ₹80 lakh to cover yourself"
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "Company cover is your only life cover",
+          "why": "It ends when you leave, and buying later costs more.",
+          "ask": "What happens on my last day?"
+        },
+        {
+          "sign": "Cover far below your family's need",
+          "why": "10 to 15 times yearly income is a common guide. Market rule of thumb, not a legal limit.",
+          "ask": "Can I top up?"
+        },
+        {
+          "sign": "Free cover limit lower than your sum assured",
+          "why": "The extra may not be in force.",
+          "ask": "Are my medicals complete?"
+        },
+        {
+          "sign": "Rider is accelerated",
+          "why": "A critical illness payout reduces what your family gets later.",
+          "ask": "Is the rider on top of the death cover?"
+        },
+        {
+          "sign": "Old or missing nominee",
+          "why": "Money can be delayed or disputed.",
+          "ask": "Whom have I nominated?"
+        }
+      ],
+      "questions": [
+        "What is my sum assured and how is it set?",
+        "What is the free cover limit?",
+        "Are any causes excluded?",
+        "Is there a voluntary top-up and its price?",
+        "Can I convert the cover when I leave?"
+      ],
+      "sources": [],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-edli": {
+      "id": "guide-edli",
+      "title": "EDLI: Life Cover with Your PF",
+      "shortName": "EDLI",
+      "short": "Free life cover that comes with EPF membership.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "Employees' Deposit Linked Insurance pays your family if you die while a member of EPF in service. You do not pay for it: your employer contributes. Employers with an approved better insurance scheme can be exempted.",
+      "terms": [
+        {
+          "term": "EPF member",
+          "meaning": "Someone with an active provident fund account through an employer. EDLI comes with it."
+        },
+        {
+          "term": "Wage ceiling",
+          "meaning": "The salary used for the calculation is limited. Reported as ₹25,000 a month from 17 September 2026."
+        },
+        {
+          "term": "Average monthly wage",
+          "meaning": "Your average PF wage over the previous 12 months, up to the ceiling."
+        },
+        {
+          "term": "Average PF balance",
+          "meaning": "Your average provident fund balance over the previous 12 months."
+        },
+        {
+          "term": "Assurance benefit",
+          "meaning": "The EDLI payout. Reported maximum ₹7 lakh and minimum ₹2.5 lakh, with conditions on the minimum."
+        },
+        {
+          "term": "Employer contribution",
+          "meaning": "A small charge paid by the employer, reported as up to ₹125 a month per employee."
+        },
+        {
+          "term": "Exempted establishment",
+          "meaning": "An employer that uses its own approved insurance in place of EDLI.",
+          "why": "Its benefit should be at least as good."
+        },
+        {
+          "term": "Nomination (e-nomination)",
+          "meaning": "Naming your family members on the EPFO portal.",
+          "why": "Without it, claims take much longer."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "The payout formula",
+          "formula": "35 × average monthly wage + 50% of average PF balance (that part up to ₹1.75 lakh), within ₹7 lakh",
+          "rows": [
+            {
+              "label": "Wage ₹18,000 × 35",
+              "value": "₹6,30,000"
+            },
+            {
+              "label": "Average balance ₹1,00,000, half",
+              "value": "₹50,000"
+            },
+            {
+              "label": "Total",
+              "value": "₹6,80,000"
+            }
+          ],
+          "result": "Payout ₹6,80,000"
+        },
+        {
+          "title": "When the cap applies",
+          "formula": "Same formula at the wage ceiling",
+          "rows": [
+            {
+              "label": "₹25,000 × 35",
+              "value": "₹8,75,000"
+            },
+            {
+              "label": "Plus balance part",
+              "value": "up to ₹1,75,000"
+            }
+          ],
+          "result": "Payout limited to ₹7 lakh"
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "No e-nomination filed",
+          "why": "Your family faces delays and extra paperwork.",
+          "ask": "Is my nomination approved on the portal?"
+        },
+        {
+          "sign": "Treating EDLI as enough life cover",
+          "why": "At most ₹7 lakh as reported.",
+          "ask": "What other life cover do I have?"
+        },
+        {
+          "sign": "PF not deposited on time",
+          "why": "Gaps can complicate a claim.",
+          "ask": "Does my passbook show every month?"
+        },
+        {
+          "sign": "Employer says it is exempted but shows no policy",
+          "why": "You cannot know your cover.",
+          "ask": "What does the replacement scheme pay?"
+        }
+      ],
+      "questions": [
+        "Are we covered by EDLI or a replacement scheme?",
+        "Is my e-nomination complete?",
+        "Who helps my family file a claim?"
+      ],
+      "sources": [
+        {
+          "title": "Upstox: EDLI cap after the wage ceiling change",
+          "url": "https://upstox.com/news/personal-finance/latest-updates/epfo-wage-ceiling-hike-can-take-edli-calculation-to-10-5-lakh-but-payout-remains-capped-at-7-lakh-here-s-why/article-201165/"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-wellness-opd": {
+      "id": "guide-wellness-opd",
+      "title": "Health Check-ups, OPD and Wellness",
+      "shortName": "Check-ups and OPD",
+      "short": "Everyday health benefits outside a hospital stay.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "Benefits for health spending that normal insurance does not pay: preventive tests, doctor visits, medicines, dental, vision and wellness programmes. They are company choices, so the policy wording matters.",
+      "terms": [
+        {
+          "term": "OPD cover",
+          "meaning": "Pays for treatment without admission: consultations, tests and medicines."
+        },
+        {
+          "term": "Preventive health check-up",
+          "meaning": "Tests done to catch problems early, usually once a year at listed centres."
+        },
+        {
+          "term": "Wallet",
+          "meaning": "A fixed yearly amount you spend across allowed health items."
+        },
+        {
+          "term": "Cashless and reimbursement",
+          "meaning": "Used directly at partner providers, or paid by you and claimed later."
+        },
+        {
+          "term": "Item cap",
+          "meaning": "A limit within the wallet, for example on dental or spectacles."
+        },
+        {
+          "term": "Teleconsultation",
+          "meaning": "Doctor consultation by phone or video."
+        },
+        {
+          "term": "Employee Assistance Programme (EAP)",
+          "meaning": "Confidential counselling, often including family.",
+          "why": "Ask what the employer can see."
+        },
+        {
+          "term": "Lapse and carry forward",
+          "meaning": "Whether unused money is lost or moves to next year."
+        },
+        {
+          "term": "Health data consent",
+          "meaning": "Your permission for results to be shared.",
+          "why": "Read it before accepting."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "Value of a wallet",
+          "formula": "What you will actually use, not the headline amount",
+          "rows": [
+            {
+              "label": "Wallet",
+              "value": "₹15,000"
+            },
+            {
+              "label": "Dental cap",
+              "value": "₹3,000"
+            },
+            {
+              "label": "Your likely use",
+              "value": "₹7,000"
+            }
+          ],
+          "result": "Real value: ₹7,000"
+        },
+        {
+          "title": "A paid OPD add-on",
+          "formula": "Compare premium with expected spend",
+          "rows": [
+            {
+              "label": "Add-on premium",
+              "value": "₹6,000"
+            },
+            {
+              "label": "Cover limit",
+              "value": "₹10,000"
+            },
+            {
+              "label": "Usual yearly spend",
+              "value": "₹4,000"
+            }
+          ],
+          "result": "Here you would pay more than you get back"
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "Small caps inside a large wallet",
+          "why": "You cannot use the full amount.",
+          "ask": "What are the item limits?"
+        },
+        {
+          "sign": "Unused balance lapses",
+          "why": "Money is lost at year end.",
+          "ask": "What is the last claim date?"
+        },
+        {
+          "sign": "Very few partner centres",
+          "why": "The benefit is hard to use.",
+          "ask": "Which centres are near me?"
+        },
+        {
+          "sign": "Employer sees individual results",
+          "why": "A privacy risk.",
+          "ask": "What is shared, and with whom?"
+        },
+        {
+          "sign": "Paid add-on priced near its limit",
+          "why": "Little real insurance in it.",
+          "ask": "What is the premium against the limit?"
+        }
+      ],
+      "questions": [
+        "What is covered and what are the caps?",
+        "Are family members included?",
+        "How do I book and claim?",
+        "Is any of this taxable on my payslip? I have not confirmed the tax treatment.",
+        "Who can see my health data?"
+      ],
+      "sources": [
+        {
+          "title": "TaxGuru: salary provisions, employer premium and hospital treatment",
+          "url": "https://taxguru.in/income-tax/provisions-relating-income-chargeable-head-salaries-income-tax-act-2026.html"
+        },
+        {
+          "title": "Plum: 80D and group health insurance",
+          "url": "https://www.plumhq.com/blog/section-80d-group-health-insurance"
+        },
+        {
+          "title": "A2Z Taxcorp: perquisite valuation in the 2026 Rules",
+          "url": "https://a2ztaxcorp.net/cbdt-updates-perquisite-valuation-for-salaried-employees-in-new-income-tax-rules-2026/"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-parenthood": {
+      "id": "guide-parenthood",
+      "title": "Maternity, Paternity and Childcare",
+      "shortName": "Parenthood",
+      "short": "Leave and support around a child, by law and by company policy.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "Maternity benefit is a legal right under the Code on Social Security, 2020. Paternity leave in private companies is mostly company policy. Adoption, childcare and insurance benefits vary, so read both the law and your handbook.",
+      "terms": [
+        {
+          "term": "Maternity benefit",
+          "meaning": "Paid leave around childbirth. Reported as 26 weeks for the first two children and 12 weeks after that."
+        },
+        {
+          "term": "Eligibility",
+          "meaning": "Reported as at least 80 days of actual work in the 12 months before the expected delivery date."
+        },
+        {
+          "term": "Pre-natal and post-natal split",
+          "meaning": "How many weeks can be taken before delivery. Ask for the permitted split."
+        },
+        {
+          "term": "Adoption and commissioning leave",
+          "meaning": "Leave for adopting or surrogacy parents, usually 12 weeks. A 2026 Supreme Court ruling is reported to have removed the 3-month child age limit for adoption."
+        },
+        {
+          "term": "Paternity leave",
+          "meaning": "Leave for the father or partner. No general legal right in private companies was found."
+        },
+        {
+          "term": "Crèche",
+          "meaning": "Childcare at or near work. Widely reported as required for establishments with 50 or more employees; employers may pay an allowance instead under the 2026 rules."
+        },
+        {
+          "term": "Insurance maternity limit",
+          "meaning": "A cap on delivery costs under the health policy, often separate for normal and caesarean."
+        },
+        {
+          "term": "Newborn cover",
+          "meaning": "Cover for the baby.",
+          "why": "Check whether it starts on day one and the deadline to add the baby."
+        },
+        {
+          "term": "Return-to-work options",
+          "meaning": "Work from home, flexible or phased hours after leave."
+        },
+        {
+          "term": "Clawback",
+          "meaning": "A rule to repay extra benefits if you leave soon after returning."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "Value of 26 weeks of paid leave",
+          "formula": "Weekly wage × 26. Pay is based on average daily wage.",
+          "rows": [
+            {
+              "label": "₹80,000 a month, about",
+              "value": "₹18,460 a week"
+            },
+            {
+              "label": "× 26 weeks",
+              "value": "about ₹4.8 lakh"
+            }
+          ],
+          "result": "Check whether variable pay and allowances count"
+        },
+        {
+          "title": "Delivery cost against insurance limit",
+          "formula": "Bill − policy limit",
+          "rows": [
+            {
+              "label": "Caesarean bill",
+              "value": "₹1,50,000"
+            },
+            {
+              "label": "Maternity limit",
+              "value": "₹75,000"
+            }
+          ],
+          "result": "You pay ₹75,000"
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "Bonus or variable pay cut for leave period without a stated rule",
+          "why": "Pay can fall more than expected.",
+          "ask": "How is variable pay treated?"
+        },
+        {
+          "sign": "Rating or promotion penalty for leave",
+          "why": "The law protects against dismissal during maternity leave; check how reviews are handled.",
+          "ask": "How is the review done in that year?"
+        },
+        {
+          "sign": "Low insurance maternity limit",
+          "why": "City delivery costs often exceed it.",
+          "ask": "What are the limits?"
+        },
+        {
+          "sign": "Short window to add a newborn",
+          "why": "The baby can be left uncovered.",
+          "ask": "How many days do I have?"
+        },
+        {
+          "sign": "Clawback on company top-up benefits",
+          "why": "Leaving may cost money.",
+          "ask": "Is anything repayable?"
+        }
+      ],
+      "questions": [
+        "How many weeks do I get and when must I apply?",
+        "Is there paternity or adoption leave?",
+        "Which pay components continue?",
+        "What childcare support exists?",
+        "What flexibility is there on return?"
+      ],
+      "sources": [
+        {
+          "title": "K&S Partners: maternity and crèche under the labour codes",
+          "url": "https://ksandk.com/labour-employment/india-maternity-benefit-rules-2026/"
+        },
+        {
+          "title": "iPleaders: maternity benefit 2026",
+          "url": "https://blog.ipleaders.in/?p=129515"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-car-lease": {
+      "id": "guide-car-lease",
+      "title": "Car Lease Benefit",
+      "shortName": "Car lease deal",
+      "short": "Judge the lease deal: rate, residual value and exit cost.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "Your company leases a car and takes the cost from your CTC. The tax saving is explained in the salary component page Car Lease. This guide is about the deal itself: what the rental hides, what you pay at the end and what happens if you leave early. Numbers are illustrations.",
+      "terms": [
+        {
+          "term": "Lessor and lessee",
+          "meaning": "The leasing company owns the car (lessor). Your employer hires it (lessee) and you use it."
+        },
+        {
+          "term": "On-road price",
+          "meaning": "Showroom price plus registration, insurance and other charges.",
+          "why": "Check the dealer discount was passed on."
+        },
+        {
+          "term": "Lease tenure",
+          "meaning": "The length of the lease, usually 3 to 5 years."
+        },
+        {
+          "term": "Lease rental",
+          "meaning": "The monthly payment. It includes repayment, interest and any services bundled in."
+        },
+        {
+          "term": "Implied interest rate (money factor)",
+          "meaning": "The interest rate hidden inside the rental.",
+          "why": "Ask for it. A low-looking rental can carry a high rate."
+        },
+        {
+          "term": "Residual value",
+          "meaning": "The price of the car left unpaid at the end of the lease. You pay it if you want to own the car.",
+          "why": "A high residual lowers the rental but leaves a bigger final bill."
+        },
+        {
+          "term": "Buyback / purchase option",
+          "meaning": "Your right to buy the car at the end, and at what price."
+        },
+        {
+          "term": "Foreclosure",
+          "meaning": "Ending the lease early. You usually pay the outstanding amount plus a fee."
+        },
+        {
+          "term": "Transfer of lease",
+          "meaning": "Moving the lease to your new employer, if both sides agree."
+        },
+        {
+          "term": "Bundled services",
+          "meaning": "Insurance, maintenance, tyres or roadside help included in the rental.",
+          "why": "Compare their price outside."
+        },
+        {
+          "term": "Gap cover",
+          "meaning": "Covers the shortfall if the car is a total loss and insurance pays less than the lease balance."
+        },
+        {
+          "term": "Mileage limit",
+          "meaning": "A cap on kilometres, with extra charges beyond it."
+        },
+        {
+          "term": "GST on rentals",
+          "meaning": "Tax on the lease. Check whether quotes include it."
+        },
+        {
+          "term": "Perquisite",
+          "meaning": "The fixed value added to your taxable salary for using the car."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "The rental and what you pay in all",
+          "formula": "₹15 lakh car, 48 months, 11% implied rate, ₹4.5 lakh residual. GST and services excluded.",
+          "rows": [
+            {
+              "label": "Monthly rental",
+              "value": "about ₹31,260"
+            },
+            {
+              "label": "48 rentals",
+              "value": "about ₹15.0 lakh"
+            },
+            {
+              "label": "Residual to own the car",
+              "value": "₹4.5 lakh"
+            }
+          ],
+          "result": "Total about ₹19.5 lakh"
+        },
+        {
+          "title": "What a higher hidden rate costs",
+          "formula": "Same car and residual",
+          "rows": [
+            {
+              "label": "Rental at 11%",
+              "value": "about ₹31,260"
+            },
+            {
+              "label": "Rental at 14%",
+              "value": "about ₹33,940"
+            }
+          ],
+          "result": "About ₹1.29 lakh more over 4 years"
+        },
+        {
+          "title": "Is the residual fair?",
+          "formula": "Compare it with the likely resale price at the end",
+          "rows": [
+            {
+              "label": "Residual ₹4.5 lakh, market ₹5.5 lakh",
+              "value": "₹1 lakh in your favour"
+            },
+            {
+              "label": "Residual ₹4.5 lakh, market ₹3.5 lakh",
+              "value": "₹1 lakh overpaid"
+            }
+          ],
+          "result": "Check used-car prices for the same model and age"
+        },
+        {
+          "title": "Leaving after 2 years",
+          "formula": "Same lease at 11%. Example fee 5%.",
+          "rows": [
+            {
+              "label": "Outstanding amount",
+              "value": "about ₹10.3 lakh"
+            },
+            {
+              "label": "Foreclosure fee",
+              "value": "about ₹52,000"
+            }
+          ],
+          "result": "About ₹10.8 lakh to close it"
+        },
+        {
+          "title": "Possible tax when you buy cheaply",
+          "formula": "Older valuation method for a car passed on by the employer: cost less 20% a year on the reducing value. Confirm with payroll that it applies.",
+          "rows": [
+            {
+              "label": "₹15 lakh after 4 years",
+              "value": "₹6.14 lakh"
+            },
+            {
+              "label": "You pay",
+              "value": "₹4.5 lakh"
+            }
+          ],
+          "result": "About ₹1.64 lakh could be taxed as a benefit"
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "Implied rate not disclosed",
+          "why": "You cannot compare it with a car loan.",
+          "ask": "What is the interest rate in the rental?"
+        },
+        {
+          "sign": "Rate well above car loan rates",
+          "why": "The tax saving may be eaten up. Market rule of thumb, not a legal limit.",
+          "ask": "How does it compare with a bank loan?"
+        },
+        {
+          "sign": "Residual far above likely resale value",
+          "why": "You overpay to own the car.",
+          "ask": "How was the residual fixed?"
+        },
+        {
+          "sign": "No written buyback price",
+          "why": "The final price can change.",
+          "ask": "Is it in the agreement?"
+        },
+        {
+          "sign": "Foreclosure means paying all remaining rentals",
+          "why": "You pay interest you have not used.",
+          "ask": "Show the closing figure at months 12, 24 and 36."
+        },
+        {
+          "sign": "No transfer to a new employer",
+          "why": "Changing jobs forces a large payment.",
+          "ask": "Can the lease move?"
+        },
+        {
+          "sign": "No gap cover",
+          "why": "A total loss can leave you paying for a car you do not have.",
+          "ask": "Is gap cover included?"
+        },
+        {
+          "sign": "Compulsory costly extras",
+          "why": "Raises the rental.",
+          "ask": "Which services are optional?"
+        }
+      ],
+      "questions": [
+        "What are the on-road price, discount, rate and residual?",
+        "Is GST included in the rental?",
+        "Who buys the car at the end, and for how much?",
+        "What do I pay if I resign or am let go?",
+        "Who pays insurance, repairs and the insurance deductible?",
+        "What are the tax effects at the end?"
+      ],
+      "sources": [
+        {
+          "title": "CalcGuru: perquisite valuation, new rules 2026",
+          "url": "https://calcguru.in/perquisite-valuation-new-rules-2026/"
+        },
+        {
+          "title": "Patron Accounting: perquisite valuation rules 2026",
+          "url": "https://www.patronaccounting.com/blog/perquisite-valuation-rules-2026"
+        },
+        {
+          "title": "VahanBazaar: company car policy and tax 2026",
+          "url": "https://vahanbazaar.in/tips/fleet-company-car-policy-tax-india-vahanbazaar"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-meal-card": {
+      "id": "guide-meal-card",
+      "title": "Meal Card Benefit",
+      "shortName": "Meal card deal",
+      "short": "Use a meal card well and avoid losing money on it.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "A prepaid card for food, taken out of your CTC. The salary component page Meal Cards explains the tax rule. This guide covers the practical terms.",
+      "terms": [
+        {
+          "term": "Meal card or voucher",
+          "meaning": "Money loaded for food only, which cannot be taken as cash."
+        },
+        {
+          "term": "Per meal limit",
+          "meaning": "Reported as ₹200 per meal tax-free from 1 April 2026."
+        },
+        {
+          "term": "Monthly load",
+          "meaning": "What goes on the card each month, often ₹8,800."
+        },
+        {
+          "term": "Flexi benefit plan",
+          "meaning": "The menu of salary parts you can choose from."
+        },
+        {
+          "term": "Merchant network",
+          "meaning": "Where the card works."
+        },
+        {
+          "term": "Expiry",
+          "meaning": "When unused money or the card lapses."
+        },
+        {
+          "term": "Opt-in window",
+          "meaning": "When you can start, change or stop the card."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "Yearly saving",
+          "formula": "Load × 12 × tax rate",
+          "rows": [
+            {
+              "label": "₹8,800 × 12",
+              "value": "₹1,05,600"
+            },
+            {
+              "label": "At 31.2%",
+              "value": "about ₹32,900"
+            },
+            {
+              "label": "At 20.8%",
+              "value": "about ₹22,000"
+            }
+          ]
+        },
+        {
+          "title": "When unused money erases the saving",
+          "formula": "20.8% tax rate",
+          "rows": [
+            {
+              "label": "Saving on a year's load",
+              "value": "about ₹22,000"
+            },
+            {
+              "label": "Balance lost to expiry",
+              "value": "₹25,000"
+            }
+          ],
+          "result": "You are worse off by about ₹3,000"
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "Balance expires quickly",
+          "why": "Unused money is lost.",
+          "ask": "When does it lapse?"
+        },
+        {
+          "sign": "Few merchants near you",
+          "why": "Money piles up unused.",
+          "ask": "Where can I use it?"
+        },
+        {
+          "sign": "Card fees charged to you",
+          "why": "Reduces the benefit.",
+          "ask": "Are there charges?"
+        },
+        {
+          "sign": "Load higher than you spend on food",
+          "why": "Locks money you could save.",
+          "ask": "Can I choose a lower amount?"
+        },
+        {
+          "sign": "No option to stop mid-year",
+          "why": "You are stuck if needs change.",
+          "ask": "When can I change it?"
+        }
+      ],
+      "questions": [
+        "What is the monthly load and can I choose it?",
+        "When does the balance expire?",
+        "What happens when I leave?",
+        "Does it work with food delivery apps?"
+      ],
+      "sources": [
+        {
+          "title": "Tax2win: meal voucher tax exemption 2026",
+          "url": "https://tax2win.in/guide/meal-voucher-itr-tax-saving-guide-india-2026"
+        },
+        {
+          "title": "CAalley: meal cards under the draft rules",
+          "url": "https://www.caalley.com/news-updates/indian-news/get-up-to-rs-1-05-lakh-income-tax-exemption-on-meal-cards-draft-tax-rules-2026-boost-salaried-savings"
+        },
+        {
+          "title": "Pazcare: structuring food allowance in the new tax regime",
+          "url": "https://www.pazcare.com/blog/how-hrs-should-structure-food-allowance-in-the-new-tax-regime"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-devices": {
+      "id": "guide-devices",
+      "title": "Phone, Internet and Devices",
+      "shortName": "Phone and devices",
+      "short": "Bill reimbursements, company devices and buy-back terms.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "Support for phone bills, home internet and work devices. Tax on bills is covered in the salary component pages Mobile and Internet. This guide covers limits and ownership.",
+      "terms": [
+        {
+          "term": "Reimbursement",
+          "meaning": "You pay and claim against bills. Reported as not taxed."
+        },
+        {
+          "term": "Allowance",
+          "meaning": "A fixed sum paid without bills. Taxed as salary."
+        },
+        {
+          "term": "Cap",
+          "meaning": "The most you can claim, usually by grade."
+        },
+        {
+          "term": "Company-owned device",
+          "meaning": "The employer owns it and you return it when you leave."
+        },
+        {
+          "term": "Device allowance or purchase scheme",
+          "meaning": "Money or instalments for a device you buy.",
+          "why": "Tax depends on who owns it."
+        },
+        {
+          "term": "Buy-back",
+          "meaning": "Your option to keep the device by paying a set price."
+        },
+        {
+          "term": "Bring your own device (BYOD)",
+          "meaning": "Using your own device for work, often with company security software.",
+          "why": "It may be able to wipe data."
+        },
+        {
+          "term": "Recovery",
+          "meaning": "Amount taken from final pay for loss, damage or an unreturned device."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "Reimbursement against a bill",
+          "formula": "Lower of bill and cap",
+          "rows": [
+            {
+              "label": "Monthly bill",
+              "value": "₹1,200"
+            },
+            {
+              "label": "Cap",
+              "value": "₹1,000"
+            }
+          ],
+          "result": "₹1,000 reimbursed, ₹200 is yours"
+        },
+        {
+          "title": "Device instalment scheme if you leave",
+          "formula": "Example terms",
+          "rows": [
+            {
+              "label": "Laptop cost",
+              "value": "₹90,000"
+            },
+            {
+              "label": "Spread over",
+              "value": "36 months"
+            },
+            {
+              "label": "Leaving after 12 months",
+              "value": "24 months left"
+            }
+          ],
+          "result": "₹60,000 may be recovered"
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "Full price recovery on exit",
+          "why": "You may pay for a used device as new.",
+          "ask": "How is the recovery worked out?"
+        },
+        {
+          "sign": "Unclear damage rules",
+          "why": "Ordinary wear may be charged.",
+          "ask": "Who pays for repairs?"
+        },
+        {
+          "sign": "Company can wipe your personal phone",
+          "why": "You can lose photos and data.",
+          "ask": "What can IT see and delete?"
+        },
+        {
+          "sign": "Unused cap lapses monthly",
+          "why": "Small amounts are lost.",
+          "ask": "Does it carry forward?"
+        },
+        {
+          "sign": "Fixed allowance presented as tax-free",
+          "why": "It is taxable.",
+          "ask": "Is it paid against bills?"
+        }
+      ],
+      "questions": [
+        "What are my caps and claim deadline?",
+        "Who owns the device?",
+        "Can I buy it, and at what price?",
+        "What happens to my data when I leave?"
+      ],
+      "sources": [
+        {
+          "title": "Pluxee: mobile reimbursement tax rules 2026",
+          "url": "https://www.pluxee.in/blog/mobile-reimbursement-india-tax-rules-guidelines/"
+        },
+        {
+          "title": "CSM & Co: telephone and internet allowance",
+          "url": "https://csmllp.in/telephone-and-internet-allowance-is-it-taxable/"
+        },
+        {
+          "title": "StudyCafe: is telephone and internet allowance taxable",
+          "url": "https://studycafe.in/is-telephone-and-internet-allowance-taxable-373726.html"
+        },
+        {
+          "title": "Keka: internet allowance, exemption and claim rules",
+          "url": "https://www.keka.com/internet-allowance"
+        },
+        {
+          "title": "Pluxee: employee internet allowance in India 2026",
+          "url": "https://www.pluxee.in/blog/employee-internet-allowance-in-india-exemptions-best-practices/"
+        },
+        {
+          "title": "ClearTax: telephone and internet allowance tax exemption",
+          "url": "https://cleartax.in/s/telephone-and-internet-allowance-tax-exemption"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-corporate-nps": {
+      "id": "guide-corporate-nps",
+      "title": "Corporate NPS",
+      "shortName": "Corporate NPS",
+      "short": "Employer pension contributions: value, lock-in and exit.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "Your employer puts part of your CTC into your National Pension System account. The salary component page NPS explains the deductions. This guide covers what you give up and get: investment choices, charges and lock-in.",
+      "terms": [
+        {
+          "term": "PRAN",
+          "meaning": "Your permanent NPS account number. It stays with you across jobs."
+        },
+        {
+          "term": "Tier I",
+          "meaning": "The pension account, with restricted withdrawal. Employer money goes here."
+        },
+        {
+          "term": "Tier II",
+          "meaning": "A voluntary account with free withdrawal and generally no tax benefit."
+        },
+        {
+          "term": "Pension fund manager",
+          "meaning": "The company that invests your money."
+        },
+        {
+          "term": "Asset allocation",
+          "meaning": "The split between shares, company bonds and government bonds."
+        },
+        {
+          "term": "Active and auto choice",
+          "meaning": "You pick the split, or it changes automatically with age."
+        },
+        {
+          "term": "Annuity",
+          "meaning": "A pension bought from an insurer with part of your money at exit."
+        },
+        {
+          "term": "Lump sum",
+          "meaning": "The part you can take as cash at exit. Check the current share allowed, as exit rules have changed over time."
+        },
+        {
+          "term": "Employer contribution limit",
+          "meaning": "Tax-free up to 14% of Basic + DA in the new regime."
+        },
+        {
+          "term": "Combined cap",
+          "meaning": "Employer NPS, PF and superannuation above ₹7.5 lakh a year are taxed."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "Yearly tax saving",
+          "formula": "Basic + DA ₹7,20,000, 31.2% rate",
+          "rows": [
+            {
+              "label": "14% contribution",
+              "value": "₹1,00,800"
+            },
+            {
+              "label": "Tax saved",
+              "value": "about ₹31,450"
+            }
+          ],
+          "result": "The money is locked in, so it is not extra take-home"
+        },
+        {
+          "title": "Effect on take-home",
+          "formula": "If the contribution is taken from existing pay",
+          "rows": [
+            {
+              "label": "Moved to NPS",
+              "value": "₹8,400 a month"
+            },
+            {
+              "label": "Tax no longer paid",
+              "value": "about ₹2,620"
+            }
+          ],
+          "result": "Take-home falls by about ₹5,780 a month"
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "Needing this money before retirement",
+          "why": "Withdrawal is restricted.",
+          "ask": "What are the partial withdrawal rules?"
+        },
+        {
+          "sign": "Default investment never reviewed",
+          "why": "It may not suit your age or risk.",
+          "ask": "What is my current allocation?"
+        },
+        {
+          "sign": "Contributions deposited late",
+          "why": "You miss investment time.",
+          "ask": "Does my statement match payslips?"
+        },
+        {
+          "sign": "Close to the ₹7.5 lakh combined cap",
+          "why": "The excess is taxed.",
+          "ask": "What is my total with PF?"
+        },
+        {
+          "sign": "Not understanding the annuity part",
+          "why": "Not all your money comes as cash.",
+          "ask": "What must be used for a pension?"
+        }
+      ],
+      "questions": [
+        "What percentage can I choose, and when can I change it?",
+        "Is it extra to CTC or carved out of it?",
+        "Which fund manager and charges apply?",
+        "How do I move the account when I leave?"
+      ],
+      "sources": [
+        {
+          "title": "TaxBuddy: tax benefits of NPS under Section 80CCD, old vs new regime",
+          "url": "https://www.taxbuddy.com/blog/tax-benefits-of-nps-under-section-80ccd-old-vs-new-regime-explained"
+        },
+        {
+          "title": "Olambit: NPS tax benefit, 80CCD is now Section 124",
+          "url": "https://www.olambit.com/blog/section-80ccd-nps-deduction-new-act-2025/"
+        },
+        {
+          "title": "CalcGuru: Section 80CCD(2) employer NPS in the new regime 2026-27",
+          "url": "https://calcguru.in/80ccd2-employer-nps-new-regime/"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-loans": {
+      "id": "guide-loans",
+      "title": "Employee Loans and Salary Advance",
+      "shortName": "Loans and advances",
+      "short": "Borrowing from your employer: tax, repayment and exit.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "Money your employer lends or pays early, recovered from salary. It can be cheaper than a bank loan, but it ties you to the job and may be taxed.",
+      "terms": [
+        {
+          "term": "Salary advance",
+          "meaning": "Next pay given early and recovered soon after."
+        },
+        {
+          "term": "Employee loan",
+          "meaning": "A larger amount repaid in instalments over months or years."
+        },
+        {
+          "term": "EMI",
+          "meaning": "The fixed monthly instalment taken from salary."
+        },
+        {
+          "term": "Flat and reducing rate",
+          "meaning": "Flat charges interest on the full amount all along. Reducing charges only on what is still owed.",
+          "why": "A flat rate costs far more than it looks."
+        },
+        {
+          "term": "Perquisite on interest",
+          "meaning": "The saving from a cheap loan is added to taxable income, measured against a prescribed bank rate."
+        },
+        {
+          "term": "Exemption limit",
+          "meaning": "Loans up to ₹2 lakh in total are reported to carry no perquisite from 1 April 2026."
+        },
+        {
+          "term": "Medical loan exemption",
+          "meaning": "Loans for listed serious diseases are reported as exempt even above the limit, except any part repaid by insurance."
+        },
+        {
+          "term": "Acceleration",
+          "meaning": "The whole balance becomes due at once, usually on exit."
+        },
+        {
+          "term": "Set-off",
+          "meaning": "Recovering the balance from your final settlement."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "Tax on an interest-free loan",
+          "formula": "Assumed bank rate 10%, balance held for a year, 31.2% rate",
+          "rows": [
+            {
+              "label": "Loan",
+              "value": "₹5,00,000"
+            },
+            {
+              "label": "Interest benefit",
+              "value": "₹50,000"
+            }
+          ],
+          "result": "Tax about ₹15,600 for the year"
+        },
+        {
+          "title": "Flat against reducing rate",
+          "formula": "₹3 lakh for 2 years at 8%",
+          "rows": [
+            {
+              "label": "Flat: interest",
+              "value": "₹48,000"
+            },
+            {
+              "label": "Reducing: interest",
+              "value": "about ₹25,600"
+            }
+          ],
+          "result": "Same headline rate, very different cost"
+        },
+        {
+          "title": "Leaving mid-loan",
+          "formula": "Example",
+          "rows": [
+            {
+              "label": "Loan ₹3 lakh, paid 10 of 24 equal parts",
+              "value": "₹1.75 lakh due"
+            },
+            {
+              "label": "Final settlement",
+              "value": "₹1.2 lakh"
+            }
+          ],
+          "result": "You must still pay ₹55,000"
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "Whole balance due on exit",
+          "why": "A job change needs ready cash.",
+          "ask": "What is the repayment rule if I leave?"
+        },
+        {
+          "sign": "Flat interest rate",
+          "why": "Higher true cost.",
+          "ask": "Is it flat or reducing?"
+        },
+        {
+          "sign": "Linked to a service bond",
+          "why": "Leaving costs more than the loan.",
+          "ask": "Are there conditions to stay?"
+        },
+        {
+          "sign": "Deductions leave very low take-home",
+          "why": "Strains monthly budget.",
+          "ask": "What will my net pay be?"
+        },
+        {
+          "sign": "Tax effect not explained",
+          "why": "Surprise TDS.",
+          "ask": "What perquisite will be added?"
+        }
+      ],
+      "questions": [
+        "What are the limit, rate and tenure?",
+        "Can I prepay without a charge?",
+        "What happens on resignation or termination?",
+        "How is it shown in Form 16?"
+      ],
+      "sources": [
+        {
+          "title": "TaxGuru: salary provisions, employer premium and hospital treatment",
+          "url": "https://taxguru.in/income-tax/provisions-relating-income-chargeable-head-salaries-income-tax-act-2026.html"
+        },
+        {
+          "title": "Plum: 80D and group health insurance",
+          "url": "https://www.plumhq.com/blog/section-80d-group-health-insurance"
+        },
+        {
+          "title": "A2Z Taxcorp: perquisite valuation in the 2026 Rules",
+          "url": "https://a2ztaxcorp.net/cbdt-updates-perquisite-valuation-for-salaried-employees-in-new-income-tax-rules-2026/"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-esop-rsu": {
+      "id": "guide-esop-rsu",
+      "title": "ESOPs and RSUs",
+      "shortName": "ESOPs and RSUs",
+      "short": "Company shares: vesting, tax and what they are really worth.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "ESOPs give you a right to buy shares at a fixed price. RSUs give you shares free once conditions are met. Both can be valuable or worth nothing. Tax rates here are as reported: confirm before you act.",
+      "terms": [
+        {
+          "term": "Grant",
+          "meaning": "The promise of options or units. You own nothing yet."
+        },
+        {
+          "term": "Vesting",
+          "meaning": "When they become yours, usually over several years."
+        },
+        {
+          "term": "Cliff",
+          "meaning": "A minimum period before anything vests, often one year."
+        },
+        {
+          "term": "Exercise",
+          "meaning": "Buying the shares under an ESOP by paying the exercise price."
+        },
+        {
+          "term": "Exercise (strike) price",
+          "meaning": "The fixed price you pay per share."
+        },
+        {
+          "term": "Fair market value (FMV)",
+          "meaning": "The share's value on the relevant date."
+        },
+        {
+          "term": "Exercise window",
+          "meaning": "Time allowed to exercise, especially after leaving.",
+          "why": "Miss it and vested options lapse."
+        },
+        {
+          "term": "Good leaver and bad leaver",
+          "meaning": "Rules that decide what you keep depending on why you left."
+        },
+        {
+          "term": "Liquidity",
+          "meaning": "Whether you can actually sell. Private company shares may have no buyer."
+        },
+        {
+          "term": "Dilution",
+          "meaning": "Your percentage falls when more shares are issued."
+        },
+        {
+          "term": "Perquisite tax",
+          "meaning": "Salary tax on the benefit when you receive the shares."
+        },
+        {
+          "term": "Capital gains tax",
+          "meaning": "Tax on the rise in value when you sell."
+        },
+        {
+          "term": "Foreign asset reporting",
+          "meaning": "Shares in a foreign company must be reported in your tax return (Schedule FA)."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "Cash needed to exercise",
+          "formula": "1,000 options, price ₹100, FMV ₹600, 31.2% rate",
+          "rows": [
+            {
+              "label": "Perquisite: (600 − 100) × 1,000",
+              "value": "₹5,00,000"
+            },
+            {
+              "label": "Tax on it",
+              "value": "₹1,56,000"
+            },
+            {
+              "label": "Exercise cost",
+              "value": "₹1,00,000"
+            }
+          ],
+          "result": "You need ₹2,56,000 before selling anything"
+        },
+        {
+          "title": "Gain when you sell",
+          "formula": "Cost for capital gains is the FMV used for the perquisite",
+          "rows": [
+            {
+              "label": "Sale at ₹900 × 1,000",
+              "value": "₹9,00,000"
+            },
+            {
+              "label": "Less FMV at exercise",
+              "value": "₹6,00,000"
+            }
+          ],
+          "result": "Capital gain ₹3,00,000"
+        },
+        {
+          "title": "Vesting with a cliff",
+          "formula": "4,000 units over 4 years, 1-year cliff",
+          "rows": [
+            {
+              "label": "Leave at month 11",
+              "value": "Nothing"
+            },
+            {
+              "label": "Leave at month 25, yearly vesting",
+              "value": "2,000 units"
+            }
+          ]
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "Short exercise window after leaving",
+          "why": "You must find cash fast or lose them.",
+          "ask": "How many days do I get?"
+        },
+        {
+          "sign": "Paying tax on shares you cannot sell",
+          "why": "Real money out, nothing in.",
+          "ask": "Is there a buyback or listing plan?"
+        },
+        {
+          "sign": "No stated FMV or share count",
+          "why": "You cannot value the offer.",
+          "ask": "What is the FMV and total number of shares?"
+        },
+        {
+          "sign": "Company can buy back at face value",
+          "why": "Your gain can vanish.",
+          "ask": "What are the bad leaver terms?"
+        },
+        {
+          "sign": "ESOPs offered in place of salary",
+          "why": "Value is uncertain.",
+          "ask": "What is the guaranteed pay?"
+        },
+        {
+          "sign": "Much of your wealth in one share",
+          "why": "High risk. Market rule of thumb, not a legal limit.",
+          "ask": "When am I allowed to sell?"
+        }
+      ],
+      "questions": [
+        "How many units, on what schedule?",
+        "What happens on resignation, layoff or acquisition?",
+        "How is FMV decided?",
+        "Does the company qualify for startup tax deferral?",
+        "How are foreign shares and dividends reported?"
+      ],
+      "sources": [
+        {
+          "title": "Income Tax Department: ESOP taxation",
+          "url": "https://www.incometaxindia.gov.in/w/taxation-of-employee-stock-option-plan-esop-"
+        },
+        {
+          "title": "ClearTax: ESOP and RSU taxation",
+          "url": "https://cleartax.in/s/taxation-on-esop-rsu-stock-options"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-leave": {
+      "id": "guide-leave",
+      "title": "Leave Policy",
+      "shortName": "Leave policy",
+      "short": "Types of leave, what carries forward and what you are paid.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "Your leave rights come from the labour codes, state laws and company policy. The statutory figures below apply to people covered as workers; many office and managerial staff fall under state shop laws or company policy.",
+      "terms": [
+        {
+          "term": "Earned or privilege leave",
+          "meaning": "Paid leave you build up by working."
+        },
+        {
+          "term": "Casual leave",
+          "meaning": "Short notice leave for personal matters."
+        },
+        {
+          "term": "Sick leave",
+          "meaning": "Leave for illness, sometimes needing a doctor's note."
+        },
+        {
+          "term": "Accrual",
+          "meaning": "How leave is credited. Reported statutory rate: 1 day for every 20 days worked, after 180 days in a year."
+        },
+        {
+          "term": "Carry forward",
+          "meaning": "Unused leave moving to next year, reported as up to 30 days."
+        },
+        {
+          "term": "Lapse",
+          "meaning": "Leave lost if not used by a date."
+        },
+        {
+          "term": "Encashment",
+          "meaning": "Money paid for unused leave."
+        },
+        {
+          "term": "Loss of pay (LOP)",
+          "meaning": "Unpaid leave, cut from salary."
+        },
+        {
+          "term": "Sandwich rule",
+          "meaning": "Weekends or holidays between leave days counted as leave."
+        },
+        {
+          "term": "Compensatory off",
+          "meaning": "Time off for working on a rest day or holiday."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "Statutory earned leave",
+          "formula": "Days worked ÷ 20",
+          "rows": [
+            {
+              "label": "240 days worked",
+              "value": "12 days"
+            }
+          ],
+          "result": "Company policy may give more"
+        },
+        {
+          "title": "Loss of pay",
+          "formula": "Monthly pay ÷ divisor × days",
+          "rows": [
+            {
+              "label": "₹60,000 ÷ 30 × 3",
+              "value": "₹6,000"
+            },
+            {
+              "label": "₹60,000 ÷ 22 × 3",
+              "value": "about ₹8,180"
+            }
+          ],
+          "result": "The divisor matters"
+        },
+        {
+          "title": "Sandwich rule",
+          "formula": "Leave Friday and Monday",
+          "rows": [
+            {
+              "label": "Without the rule",
+              "value": "2 days"
+            },
+            {
+              "label": "With the rule",
+              "value": "4 days"
+            }
+          ]
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "Leave lapses without notice or encashment",
+          "why": "You lose earned value.",
+          "ask": "What lapses and when?"
+        },
+        {
+          "sign": "Sandwich rule",
+          "why": "Uses extra leave.",
+          "ask": "Are weekends counted?"
+        },
+        {
+          "sign": "Approval often refused",
+          "why": "You cannot use your balance.",
+          "ask": "Does refused leave carry forward?"
+        },
+        {
+          "sign": "Encashment on Basic only with a high divisor",
+          "why": "Lower payout.",
+          "ask": "How is a day's pay worked out?"
+        },
+        {
+          "sign": "Notice period cannot be adjusted and leave is not paid",
+          "why": "You lose out at exit.",
+          "ask": "How is unused leave settled?"
+        }
+      ],
+      "questions": [
+        "Which law and policy apply to me?",
+        "How much leave and how is it credited?",
+        "What carries forward or is encashed?",
+        "Can leave be used during notice?"
+      ],
+      "sources": [
+        {
+          "title": "TaxClue: leave encashment under the 2025 Act",
+          "url": "https://taxclue.in/blog/leave-encashment-taxation-income-tax-act-2025"
+        },
+        {
+          "title": "Tribune: limit raised to ₹25 lakh",
+          "url": "https://www.tribuneindia.com/news/business/income-tax-exemption-limit-for-leave-encashment-upon-retirement-for-salaried-employees-hiked-to-rs-25-lakh-511218"
+        },
+        {
+          "title": "CalcGuru: annual leave under the OSH Code",
+          "url": "https://calcguru.in/annual-leave-calculator-osh-code/"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-relocation": {
+      "id": "guide-relocation",
+      "title": "Relocation Benefit",
+      "shortName": "Relocation",
+      "short": "Moving support, and what you may have to pay back.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "Help with moving for a new job or transfer: travel, goods, temporary stay and joining costs. It is company policy, and often comes with a repayment condition.",
+      "terms": [
+        {
+          "term": "Relocation allowance",
+          "meaning": "A fixed sum for moving, with or without bills."
+        },
+        {
+          "term": "Reimbursement",
+          "meaning": "Actual costs paid back against bills."
+        },
+        {
+          "term": "Temporary accommodation",
+          "meaning": "Company-paid stay for the first days or weeks."
+        },
+        {
+          "term": "Packers and movers cover",
+          "meaning": "Insurance for your goods in transit."
+        },
+        {
+          "term": "Brokerage and deposit support",
+          "meaning": "Help with renting. A deposit may be a recoverable advance."
+        },
+        {
+          "term": "Joining bonus",
+          "meaning": "A one-time payment, usually recoverable if you leave early."
+        },
+        {
+          "term": "Clawback",
+          "meaning": "Repaying the benefit if you leave within a set period."
+        },
+        {
+          "term": "Pro-rata clawback",
+          "meaning": "Repayment reduces for each month served."
+        },
+        {
+          "term": "Gross-up",
+          "meaning": "The employer adds money to cover the tax on the benefit."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "Clawback if you leave early",
+          "formula": "₹2 lakh benefit, 24-month condition, leaving after 9 months",
+          "rows": [
+            {
+              "label": "Full repayment",
+              "value": "₹2,00,000"
+            },
+            {
+              "label": "Pro-rata: 15 of 24 months",
+              "value": "₹1,25,000"
+            }
+          ],
+          "result": "The wording decides ₹75,000"
+        },
+        {
+          "title": "A taxable allowance",
+          "formula": "31.2% rate, no gross-up",
+          "rows": [
+            {
+              "label": "Allowance",
+              "value": "₹1,00,000"
+            },
+            {
+              "label": "Tax",
+              "value": "₹31,200"
+            }
+          ],
+          "result": "You receive ₹68,800 to pay the movers"
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "Full clawback with no pro-rata",
+          "why": "Leaving late in the period costs as much as leaving early.",
+          "ask": "Does repayment reduce monthly?"
+        },
+        {
+          "sign": "Repayment of the gross amount",
+          "why": "You return tax you never received.",
+          "ask": "Gross or net?"
+        },
+        {
+          "sign": "Clawback even if the company ends your job",
+          "why": "Unfair burden.",
+          "ask": "Which exits trigger it?"
+        },
+        {
+          "sign": "Tax not explained",
+          "why": "Less money than expected.",
+          "ask": "What is taxable? I have not confirmed the current tax rules."
+        },
+        {
+          "sign": "Low caps on actual costs",
+          "why": "You pay the difference.",
+          "ask": "What are the limits?"
+        }
+      ],
+      "questions": [
+        "What is covered, and up to what amount?",
+        "Allowance or reimbursement?",
+        "How long is the repayment condition?",
+        "Is return travel covered at the end of an assignment?"
+      ],
+      "sources": [],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
+    },
+    "guide-learning": {
+      "id": "guide-learning",
+      "title": "Learning and Certification",
+      "shortName": "Learning",
+      "short": "Course funding, approvals and training bonds.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "Company money for courses and certifications. The salary component page Professional Development Allowance covers tax. This guide covers the conditions that can cost you.",
+      "terms": [
+        {
+          "term": "Learning budget",
+          "meaning": "A yearly amount you may spend on approved courses."
+        },
+        {
+          "term": "Sponsorship",
+          "meaning": "The company pays the course provider directly."
+        },
+        {
+          "term": "Reimbursement",
+          "meaning": "You pay first and claim later, often after passing."
+        },
+        {
+          "term": "Pre-approval",
+          "meaning": "Permission needed before you enrol."
+        },
+        {
+          "term": "Training bond or service agreement",
+          "meaning": "A promise to stay for a period or repay the cost."
+        },
+        {
+          "term": "Pro-rata recovery",
+          "meaning": "Repayment reduces with each month served."
+        },
+        {
+          "term": "Study leave",
+          "meaning": "Time off for classes or exams, paid or unpaid."
+        },
+        {
+          "term": "Lapse",
+          "meaning": "Unused budget lost at year end."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "Bond recovery",
+          "formula": "₹1.5 lakh course, 18-month bond, leaving after 6 months",
+          "rows": [
+            {
+              "label": "Full recovery",
+              "value": "₹1,50,000"
+            },
+            {
+              "label": "Pro-rata: 12 of 18 months",
+              "value": "₹1,00,000"
+            }
+          ]
+        },
+        {
+          "title": "Your share of a course",
+          "formula": "Cost above budget",
+          "rows": [
+            {
+              "label": "Course fee",
+              "value": "₹80,000"
+            },
+            {
+              "label": "Budget",
+              "value": "₹50,000"
+            }
+          ],
+          "result": "You pay ₹30,000"
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "Long bond for a small course",
+          "why": "Locks you in cheaply.",
+          "ask": "How long is the bond?"
+        },
+        {
+          "sign": "No pro-rata reduction",
+          "why": "Full cost due even near the end.",
+          "ask": "How does recovery reduce?"
+        },
+        {
+          "sign": "Reimbursed only if you pass",
+          "why": "A failed exam is your cost.",
+          "ask": "What if I do not pass?"
+        },
+        {
+          "sign": "Approval after enrolment not accepted",
+          "why": "Claim refused.",
+          "ask": "What must be approved first?"
+        },
+        {
+          "sign": "Bond signed with no stated amount",
+          "why": "Open-ended risk.",
+          "ask": "What exact sum is recoverable?"
+        }
+      ],
+      "questions": [
+        "What is my budget and what qualifies?",
+        "Is there a bond?",
+        "Is study leave paid?",
+        "How is it taxed on my payslip?"
+      ],
+      "sources": [
+        {
+          "title": "TaxGuru: comparative overview of salary allowances, old vs new Act",
+          "url": "https://taxguru.in/income-tax/comparative-overview-salary-allowances-old-new-income-tax-act.html"
+        },
+        {
+          "title": "TaxBizMantra: salary allowances exempt under the new tax regime",
+          "url": "https://taxbizmantra.com/salary-allowances-exempt-under-the-new-tax-regime/"
+        },
+        {
+          "title": "ClearTax: professional pursuit allowance",
+          "url": "https://cleartax.in/s/professional-pursuit-allowance"
         }
       ],
       "changelog": [
