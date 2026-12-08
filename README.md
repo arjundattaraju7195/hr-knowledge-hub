@@ -11,3 +11,9 @@ Static site (no build step). Edit content in `content/topics.json`; the app read
   It reads Google News feeds and opens a GitHub issue ("Possible update: ...") when new headlines look like a rule change.
   Bring the issue to Claude in chat, confirm against the official text, then update the page.
 - Test without posting anything: `node scripts/watch.mjs --dry`
+
+## Interface
+
+- `ui.js`: element builder, icon set, responsive table, toast.
+- `app.js`: views (home, benefits, topic, updates), search, routing, loading. Topic grouping is the `GROUPS` list at the top; unlisted topics appear under "More".
+- `style.css`: design tokens first (colour, type, spacing, radius, motion), then components. Light and dark themes.

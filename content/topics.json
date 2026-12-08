@@ -23,6 +23,14 @@
         "professional-development",
         "meals"
       ]
+    },
+    {
+      "id": "benefit-guides",
+      "title": "Benefit guides",
+      "blurb": "Terms, calculations and red flags for each employee benefit.",
+      "topics": [
+        "guide-group-health"
+      ]
     }
   ],
   "topics": {
@@ -3242,6 +3250,275 @@
         ],
         "mustMention": "group (health|medical)|employer.*(health|medical)|(health|medical).*perquisite|\\b80D\\b"
       }
+    },
+    "guide-group-health": {
+      "id": "guide-group-health",
+      "title": "Group Health Insurance",
+      "shortName": "Group Health",
+      "short": "The employer health policy: what it pays, what it cuts and what to ask.",
+      "lastVerified": "2026-12-08",
+      "lastChanged": "2026-12-08",
+      "overview": "One policy your employer buys to cover hospital costs for employees, often including family. Also called GMC (Group Mediclaim). The examples use made-up numbers. Four things decide most of what you pay yourself: room rent cap, co-pay, sub-limits and who shares the sum insured.",
+      "terms": [
+        {
+          "term": "Sum insured",
+          "meaning": "The most the insurer pays in one policy year. With ₹5 lakh, after a ₹3 lakh claim only ₹2 lakh is left until renewal."
+        },
+        {
+          "term": "Premium",
+          "meaning": "The yearly price of the policy. Your employer may pay all of it, or deduct part from salary, often for parents."
+        },
+        {
+          "term": "Dependants",
+          "meaning": "Family members who can be covered, usually spouse and children, sometimes parents or in-laws.",
+          "why": "Check age limits and whether you must opt in."
+        },
+        {
+          "term": "Family floater and individual cover",
+          "meaning": "A floater is one amount shared by the family. If your child uses ₹4 lakh of ₹5 lakh, everyone else has ₹1 lakh. Individual cover gives each person their own amount."
+        },
+        {
+          "term": "Room rent cap",
+          "meaning": "The most paid per day for your room: a fixed amount (₹5,000), a share of sum insured (1%) or a room type (single private room)."
+        },
+        {
+          "term": "ICU cap",
+          "meaning": "The daily limit for intensive care, usually set higher than the room cap."
+        },
+        {
+          "term": "Proportionate deduction",
+          "meaning": "If your room costs more than allowed, charges that rise with room type, such as doctor and surgery fees, are cut too.",
+          "why": "A ₹10,000 room against a ₹5,000 cap means only half of those charges is paid."
+        },
+        {
+          "term": "Co-pay",
+          "meaning": "A percentage of every claim that you pay. At 10% on a ₹2 lakh approved claim, you pay ₹20,000."
+        },
+        {
+          "term": "Deductible",
+          "meaning": "A fixed amount you pay before the policy starts. With ₹50,000 on a ₹2 lakh claim, the insurer pays ₹1.5 lakh.",
+          "why": "Co-pay is a share of the bill. A deductible is a fixed first slice."
+        },
+        {
+          "term": "Sub-limit",
+          "meaning": "A separate ceiling for one treatment. If cataract is capped at ₹40,000 and costs ₹70,000, you pay ₹30,000."
+        },
+        {
+          "term": "Non-payables (consumables)",
+          "meaning": "Items the policy may not pay, such as gloves, masks and registration fees.",
+          "why": "You often pay something even on a cashless claim."
+        },
+        {
+          "term": "Initial waiting period",
+          "meaning": "The first days of a policy, often 30, when illness is not covered. Accidents usually are."
+        },
+        {
+          "term": "Pre-existing disease (PED)",
+          "meaning": "A condition you already had, such as diabetes. Individual policies make you wait. Good group policies cover it from day one."
+        },
+        {
+          "term": "Specific illness waiting period",
+          "meaning": "A wait for listed treatments, such as hernia or joint replacement."
+        },
+        {
+          "term": "Exclusions",
+          "meaning": "What is never covered, commonly cosmetic surgery and experimental treatment."
+        },
+        {
+          "term": "Hospitalisation",
+          "meaning": "Usually admission for at least 24 hours. A doctor visit alone does not qualify."
+        },
+        {
+          "term": "Day care",
+          "meaning": "Listed treatments finished in under 24 hours that are still covered, such as cataract surgery or dialysis."
+        },
+        {
+          "term": "Pre and post hospitalisation",
+          "meaning": "Related tests, medicines and visits around an admission. 30/60 means 30 days before and 60 days after."
+        },
+        {
+          "term": "OPD",
+          "meaning": "Treatment without admission: consultations, medicines and tests.",
+          "why": "Usually not covered unless the policy says so."
+        },
+        {
+          "term": "Network hospital, cashless and reimbursement",
+          "meaning": "A network hospital is tied up with the insurer, which can pay it directly (cashless). Otherwise you pay and claim the money back (reimbursement).",
+          "why": "Missing the claim deadline can mean refusal."
+        },
+        {
+          "term": "TPA (Third Party Administrator)",
+          "meaning": "The company that handles approvals, ID cards and claim queries for the insurer."
+        },
+        {
+          "term": "Pre-authorisation",
+          "meaning": "The hospital's request for approval before cashless treatment. The approval can be less than the final bill."
+        },
+        {
+          "term": "Top-up and super top-up",
+          "meaning": "Extra cover above a threshold. A top-up checks each claim; a super top-up checks the year's total.",
+          "why": "With a ₹5 lakh threshold, two ₹4 lakh claims get nothing from a top-up and ₹3 lakh from a super top-up."
+        },
+        {
+          "term": "Corporate buffer",
+          "meaning": "An extra pool the employer holds for serious cases that use up an employee's cover.",
+          "why": "It often needs HR approval and has conditions."
+        },
+        {
+          "term": "Restoration",
+          "meaning": "Refills the sum insured after it is used up.",
+          "why": "Check whether the same illness or person qualifies."
+        },
+        {
+          "term": "Incurred claim ratio (ICR)",
+          "meaning": "Claims compared with premium for the group. Above 100% means claims exceeded the premium.",
+          "why": "A high ratio usually means a price rise or fewer benefits at renewal."
+        }
+      ],
+      "calculations": [
+        {
+          "title": "Room rent above the cap",
+          "formula": "Sum insured ₹5 lakh, cap 1% (₹5,000 a day). Room taken: ₹10,000 for 4 days, so 50% eligible.",
+          "rows": [
+            {
+              "label": "Room: billed ₹40,000",
+              "value": "₹20,000"
+            },
+            {
+              "label": "Doctor, surgery, nursing: billed ₹2,00,000",
+              "value": "₹1,00,000"
+            },
+            {
+              "label": "Medicines, implants, tests: billed ₹60,000 (usually not cut)",
+              "value": "₹60,000"
+            },
+            {
+              "label": "Insurer pays, on a ₹3,00,000 bill",
+              "value": "₹1,80,000"
+            }
+          ],
+          "result": "You pay ₹1,20,000"
+        },
+        {
+          "title": "The same claim with 10% co-pay",
+          "rows": [
+            {
+              "label": "Eligible amount",
+              "value": "₹1,80,000"
+            },
+            {
+              "label": "Co-pay at 10%",
+              "value": "₹18,000"
+            },
+            {
+              "label": "Insurer pays",
+              "value": "₹1,62,000"
+            }
+          ],
+          "result": "You pay ₹1,38,000"
+        },
+        {
+          "title": "Base cover plus top-up",
+          "formula": "₹8 lakh bill, ₹5 lakh base cover, top-up above ₹5 lakh. Assumes both policies cover every item.",
+          "rows": [
+            {
+              "label": "Base policy pays",
+              "value": "₹5 lakh"
+            },
+            {
+              "label": "Top-up pays",
+              "value": "₹3 lakh"
+            }
+          ]
+        },
+        {
+          "title": "Incurred claim ratio",
+          "formula": "Claims incurred ÷ premium × 100",
+          "rows": [
+            {
+              "label": "Claims",
+              "value": "₹80 lakh"
+            },
+            {
+              "label": "Premium",
+              "value": "₹1 crore"
+            }
+          ],
+          "result": "ICR 80%"
+        }
+      ],
+      "redFlags": [
+        {
+          "sign": "Room rent cap of 1% or lower",
+          "why": "Can cause large deductions in city hospitals. This is a market rule of thumb.",
+          "ask": "Is there a cap, and is it per day or by room type?"
+        },
+        {
+          "sign": "Co-pay on employees, or 20% and above on parents",
+          "why": "You pay part of every claim. This is a market rule of thumb.",
+          "ask": "Who has co-pay and how much?"
+        },
+        {
+          "sign": "Low sub-limits on common surgery",
+          "why": "A high sum insured does not help.",
+          "ask": "Which treatments have their own cap?"
+        },
+        {
+          "sign": "Under about ₹5 lakh for a whole family",
+          "why": "One major admission can use it up. This is a market rule of thumb.",
+          "ask": "Can I buy a top-up?"
+        },
+        {
+          "sign": "Waiting periods not waived",
+          "why": "You may not be covered when you need it.",
+          "ask": "Are existing illnesses and maternity covered from day one?"
+        },
+        {
+          "sign": "Claim ratio above about 80%",
+          "why": "Expect a higher premium or tighter terms. This is a market rule of thumb.",
+          "ask": "What was last year's ratio and what changes at renewal?"
+        },
+        {
+          "sign": "Few network hospitals near you",
+          "why": "You pay first and claim later.",
+          "ask": "Which nearby hospitals are cashless?"
+        },
+        {
+          "sign": "Cover ends on your last working day",
+          "why": "Leaves a gap between jobs, so consider your own policy.",
+          "ask": "Can the cover be continued or converted when I leave?"
+        }
+      ],
+      "questions": [
+        "What is the sum insured, and who shares it?",
+        "Are there room rent or ICU caps?",
+        "Is there any co-pay or sub-limit?",
+        "Who is covered, and what do parents cost me?",
+        "What are the maternity limit and newborn cover?",
+        "What is the deadline to submit a reimbursement claim?",
+        "As reported, cashless requests should be decided within 1 hour and discharge within 3 hours. How does our TPA perform?"
+      ],
+      "sources": [
+        {
+          "title": "Plum: room rent limit in group health insurance",
+          "url": "https://www.plumhq.com/blog/room-rent-limit-in-group-health-insurance"
+        },
+        {
+          "title": "Oquilia: IRDAI health master circular 2024",
+          "url": "https://www.oquilia.com/news/irdai-health-master-circular-2024-cashless-moratorium"
+        },
+        {
+          "title": "Edify: group health premium and claim ratio",
+          "url": "https://edifybrokers.com/group-health-insurance-premium-cost-india/"
+        }
+      ],
+      "changelog": [
+        {
+          "date": "2026-12-08",
+          "type": "created",
+          "note": "Guide created."
+        }
+      ]
     }
   }
 }
